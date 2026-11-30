@@ -110,19 +110,11 @@
     },
     "ShrineDeity_Epic_Productivity_Amount":
     {
-      "default": "0"
-    },
-    "ShrineDeity_Epic_AdditionalGoods_Amount":
-    {
-      "default": "2"
-    },
-    "ShrineDeity_Epic_AdditionalGoods_CycleNumber":
-    {
-      "default": "7"
+      "default": "25"
     },
     "ShrineDeity_Epic_MaintenanceBuff":
     {
-      "default": "-15"
+      "default": "-33"
     },
     "ShrineDeity_Epic_WFMaintenanceBuff":
     {

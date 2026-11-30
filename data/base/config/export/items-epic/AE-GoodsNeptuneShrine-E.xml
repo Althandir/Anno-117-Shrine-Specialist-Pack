@@ -64,19 +64,6 @@
           <Buff>
             <SourceCategory>Item</SourceCategory>
           </Buff>
-          <FactoryUpgrade>
-            <ProductivityUpgrade>
-              <Value><ModValue Insert="$ShrineDeity_Epic_Productivity_Amount"/></Value>
-              <Percental>1</Percental>
-            </ProductivityUpgrade>
-            <AdditionalOutput>
-              <Item>
-                <ForceProductSameAsFactoryOutput>1</ForceProductSameAsFactoryOutput>
-                <AdditionalOutputCycle><ModValue Insert="$ShrineDeity_Epic_AdditionalGoods_CycleNumber"/></AdditionalOutputCycle>
-                <Amount><ModValue Insert="$ShrineDeity_Epic_AdditionalGoods_Amount"/></Amount>
-              </Item>
-            </AdditionalOutput>
-          </FactoryUpgrade>
           <MaintenanceUpgrade>
             <MaintenanceFactorUpgrade>
               <Value><ModValue Insert="$ShrineDeity_Epic_MaintenanceBuff"/></Value>
@@ -143,13 +130,6 @@
               <Value><ModValue Insert="$ShrineDeity_Epic_Productivity_Amount"/></Value>
               <Percental>1</Percental>
             </ProductivityUpgrade>
-            <AdditionalOutput>
-              <Item>
-                <ForceProductSameAsFactoryOutput>1</ForceProductSameAsFactoryOutput>
-                <AdditionalOutputCycle><ModValue Insert="$ShrineDeity_Epic_AdditionalGoods_CycleNumber"/></AdditionalOutputCycle>
-                <Amount><ModValue Insert="$ShrineDeity_Epic_AdditionalGoods_Amount"/></Amount>
-              </Item>
-            </AdditionalOutput>
           </FactoryUpgrade>
           <MaintenanceUpgrade>
             <MaintenanceFactorUpgrade>
