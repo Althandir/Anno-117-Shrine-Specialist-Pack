@@ -3,8 +3,6 @@
     <Group>
 
         <!-- Specialist AE-MinorCeresShrine-R -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Follower of Ceres</Text>
@@ -15,12 +13,8 @@
                 <Text>Prays at the shrine to find the blessing of Ceres.&#xD;(Altdolphin-Shrine-Pack)</Text>
                 <LineId>1600000330</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
         <!-- Specialist AE-MinorCernunnosShrine-R -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Follower of Cernunnos</Text>
@@ -31,12 +25,8 @@
                 <Text>Prays at the shrine to find the blessing of Cernunnos.&#xD;(Altdolphin-Shrine-Pack)</Text>
                 <LineId>1600000334</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
         <!-- Specialist AE-MinorEponaShrine-R -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Follower of Epona</Text>
@@ -47,12 +37,8 @@
                 <Text>Prays at the shrine to find the blessing of Epona.&#xD;(Altdolphin-Shrine-Pack)</Text>
                 <LineId>1600000338</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
         <!-- Specialist AE-MinorMarsShrine-R -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Follower of Mars</Text>
@@ -63,12 +49,8 @@
                 <Text>Prays at the shrine to find the blessing of Mars.&#xD;(Altdolphin-Shrine-Pack)</Text>
                 <LineId>1600000342</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
         <!-- Specialist AE-MinorMercuryShrine-R -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Follower of Mercury-Lugus</Text>
@@ -79,12 +61,8 @@
                 <Text>Prays at the shrine to find the blessing of Mercury-Lugus.&#xD;(Altdolphin-Shrine-Pack)</Text>
                 <LineId>1600000346</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
         <!-- Specialist AE-MinorMinervaShrine-R -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Follower of Minerva</Text>
@@ -95,12 +73,8 @@
                 <Text>Prays at the shrine to find the blessing of Minerva.&#xD;(Altdolphin-Shrine-Pack)</Text>
                 <LineId>1600000350</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
         <!-- Specialist AE-MinorNeptuneShrine-R -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Follower of Neptune</Text>
@@ -111,8 +85,6 @@
                 <Text>Prays at the shrine to find the blessing of Neptune.&#xD;(Altdolphin-Shrine-Pack)</Text>
                 <LineId>1600000354</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
     </Group>
 
@@ -120,8 +92,6 @@
     <Group>
 
         <!-- Specialist AE-FiresafetyAllShrines-C -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Blessed Vigiles</Text>
@@ -132,12 +102,8 @@
                 <Text>Has himself blessed before every deployment to a fire.&#xD;(Altdolphin-Shrine-Pack)</Text>
                 <LineId>1600000389</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
         <!-- Specialist AE-HappinessAllShrines-C -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Blessed Custodes</Text>
@@ -148,12 +114,8 @@
                 <Text>Keeps the Streets safe with the blessing of the gods.&#xD;(Altdolphin-Shrine-Pack)</Text>
                 <LineId>1600000393</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
         <!-- Specialist AE-HealthAllShrines-C -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Smelling Shrine Visitor</Text>
@@ -164,16 +126,12 @@
                 <Text>Hopes for a divine blessing to remove her smell.&#xD;(Altdolphin-Shrine-Pack)</Text>
                 <LineId>1600000397</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
     </Group>
     
     <!-- Epic Specialists -->
     <Group>
         <!-- Specialist AE-GoodsCeresShrine-E -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Traveling Worker of Ceres</Text>
@@ -184,12 +142,8 @@
                 <Text>Chosen by Ceres to assist at her hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
                 <LineId>1600000358</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
         <!-- Specialist AE-GoodsCernunnosShrine-E -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Traveling Worker of Cernunnos</Text>
@@ -200,12 +154,8 @@
                 <Text>Chosen by Cernunnos to assist at his hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
                 <LineId>1600000362</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
         <!-- Specialist AE-GoodsEponaShrine-E -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Traveling Worker of Epona</Text>
@@ -216,12 +166,8 @@
                 <Text>Chosen by Epona to assist at her hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
                 <LineId>1600000366</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
         <!-- Specialist AE-GoodsMarsShrine-E -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Traveling Worker of Mars</Text>
@@ -232,12 +178,8 @@
                 <Text>Chosen by Mars to assist at his hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
                 <LineId>1600000370</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
         <!-- Specialist AE-GoodsMercuryShrine-E -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Traveling Worker of Mercury-Lugus</Text>
@@ -248,12 +190,8 @@
                 <Text>Chosen by Mercury-Lugus to assist at his hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;For Mercury-Lugus these are Gold and Silver.&#xD;(Altdolphin-Shrine-Pack)</Text>
                 <LineId>1600000374</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
         <!-- Specialist AE-GoodsMinervaShrine-E -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Traveling Worker of Minerva</Text>
@@ -264,12 +202,8 @@
                 <Text>Chosen by Minerva to assist at her hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
                 <LineId>1600000378</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
         <!-- Specialist AE-GoodsNeptuneShrine-E -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Traveling Worker of Neptune</Text>
@@ -280,8 +214,6 @@
                 <Text>Chosen by Neptune to assist at his hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
                 <LineId>1600000382</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
     </Group>
 
@@ -289,8 +221,6 @@
     <Group>
         
         <!-- Specialist AE-MajorCeresShrine-L -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Blessed Follower of Ceres</Text>
@@ -306,12 +236,8 @@
                 <Text>Have at least 5 Shrines of Ceres active on this Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
                 <LineId>1600000441</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
         <!-- Specialist AE-MajorCernunnosShrine-L -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Blessed Journeying Druid of Cernunnos</Text>
@@ -327,12 +253,8 @@
                 <Text>Have at least 5 Shrines of Cernunnos active on this Island.</Text>
                 <LineId>1600000448</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
         <!-- Specialist AE-MajorEponaShrine-L -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Blessed Journeying Druid of Epona</Text>
@@ -348,12 +270,8 @@
                 <Text>Have at least 5 Shrines of Epona active on this Island.</Text>
                 <LineId>1600000455</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
         <!-- Specialist AE-MajorMarsShrine-L -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Blessed Follower of Mars</Text>
@@ -369,12 +287,8 @@
                 <Text>Have at least 5 Shrines of Mars active on this Island.</Text>
                 <LineId>1600000462</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
         <!-- Specialist AE-MajorMercuryShrine-L -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Blessed Follower of Mercury-Lugus</Text>
@@ -390,12 +304,8 @@
                 <Text>Have at least 5 Shrines of Mercury-Lugus active on this Island.</Text>
                 <LineId>1600000469</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
         <!-- Specialist AE-MajorMinervaShrine-L -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Blessed Follower of Minerva</Text>
@@ -411,12 +321,8 @@
                 <Text>Have at least 5 Shrines of Minerva active on this Island.</Text>
                 <LineId>1600000476</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
         <!-- Specialist AE-MajorNeptuneShrine-L -->
-        <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Blessed Follower of Neptune</Text>
@@ -432,8 +338,6 @@
                 <Text>Have at least 5 Shrines of Neptune active on this Island.</Text>
                 <LineId>1600000483</LineId> 
             </Text>
-        </ModOp>
-        </Group>
 
     </Group>
 
