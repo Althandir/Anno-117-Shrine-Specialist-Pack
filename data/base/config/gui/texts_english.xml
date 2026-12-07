@@ -1,346 +1,328 @@
 <ModOps>
   <ModOp Add="/TextExport/Texts">
-    <!-- Common Specialists -->
-    <Group>
 
-      <!-- Specialist AE-MinorCeresShrine-R -->
-      <!-- Title -->
-      <Text>
-        <Text>Follower of Ceres</Text>
-        <LineId>1600000329</LineId> <!-- <GUID>1600000329</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>Prays at the shrine to find the blessing of Ceres.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000330</LineId>
-      </Text>
+    <!-- Specialist AE-MinorCeresShrine-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Follower of Ceres</Text>
+      <LineId>1600000329</LineId> <!-- <GUID>1600000329</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Prays at the shrine to find the blessing of Ceres.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000330</LineId>
+    </Text>
 
-      <!-- Specialist AE-MinorCernunnosShrine-R -->
-      <!-- Title -->
-      <Text>
-        <Text>Follower of Cernunnos</Text>
-        <LineId>1600000333</LineId> <!-- <GUID>1600000333</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>Prays at the shrine to find the blessing of Cernunnos.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000334</LineId>
-      </Text>
+    <!-- Specialist AE-MinorCernunnosShrine-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Follower of Cernunnos</Text>
+      <LineId>1600000333</LineId> <!-- <GUID>1600000333</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Prays at the shrine to find the blessing of Cernunnos.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000334</LineId>
+    </Text>
 
-      <!-- Specialist AE-MinorEponaShrine-R -->
-      <!-- Title -->
-      <Text>
-        <Text>Follower of Epona</Text>
-        <LineId>1600000337</LineId> <!-- <GUID>1600000337</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>Prays at the shrine to find the blessing of Epona.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000338</LineId>
-      </Text>
+    <!-- Specialist AE-MinorEponaShrine-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Follower of Epona</Text>
+      <LineId>1600000337</LineId> <!-- <GUID>1600000337</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Prays at the shrine to find the blessing of Epona.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000338</LineId>
+    </Text>
 
-      <!-- Specialist AE-MinorMarsShrine-R -->
-      <!-- Title -->
-      <Text>
-        <Text>Follower of Mars</Text>
-        <LineId>1600000341</LineId> <!-- <GUID>1600000341</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>Prays at the shrine to find the blessing of Mars.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000342</LineId>
-      </Text>
+    <!-- Specialist AE-MinorMarsShrine-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Follower of Mars</Text>
+      <LineId>1600000341</LineId> <!-- <GUID>1600000341</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Prays at the shrine to find the blessing of Mars.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000342</LineId>
+    </Text>
 
-      <!-- Specialist AE-MinorMercuryShrine-R -->
-      <!-- Title -->
-      <Text>
-        <Text>Follower of Mercury-Lugus</Text>
-        <LineId>1600000345</LineId> <!-- <GUID>1600000345</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>Prays at the shrine to find the blessing of Mercury-Lugus.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000346</LineId>
-      </Text>
+    <!-- Specialist AE-MinorMercuryShrine-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Follower of Mercury-Lugus</Text>
+      <LineId>1600000345</LineId> <!-- <GUID>1600000345</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Prays at the shrine to find the blessing of Mercury-Lugus.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000346</LineId>
+    </Text>
 
-      <!-- Specialist AE-MinorMinervaShrine-R -->
-      <!-- Title -->
-      <Text>
-        <Text>Follower of Minerva</Text>
-        <LineId>1600000349</LineId> <!-- <GUID>1600000349</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>Prays at the shrine to find the blessing of Minerva.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000350</LineId>
-      </Text>
+    <!-- Specialist AE-MinorMinervaShrine-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Follower of Minerva</Text>
+      <LineId>1600000349</LineId> <!-- <GUID>1600000349</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Prays at the shrine to find the blessing of Minerva.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000350</LineId>
+    </Text>
 
-      <!-- Specialist AE-MinorNeptuneShrine-R -->
-      <!-- Title -->
-      <Text>
-        <Text>Follower of Neptune</Text>
-        <LineId>1600000353</LineId> <!-- <GUID>1600000353</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>Prays at the shrine to find the blessing of Neptune.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000354</LineId>
-      </Text>
+    <!-- Specialist AE-MinorNeptuneShrine-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Follower of Neptune</Text>
+      <LineId>1600000353</LineId> <!-- <GUID>1600000353</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Prays at the shrine to find the blessing of Neptune.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000354</LineId>
+    </Text>
 
-    </Group>
+    <!-- Specialist AE-FiresafetyAllShrines-C -->
+    <!-- Title -->
+    <Text>
+      <Text>Blessed Vigiles</Text>
+      <LineId>1600000388</LineId> <!-- <GUID>1600000388</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Has himself blessed before every deployment to a fire.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000389</LineId>
+    </Text>
 
-    <!-- Rare Specialists -->
-    <Group>
+    <!-- Specialist AE-HappinessAllShrines-C -->
+    <!-- Title -->
+    <Text>
+      <Text>Blessed Custodes</Text>
+      <LineId>1600000392</LineId> <!-- <GUID>1600000392</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Keeps the Streets safe with the blessing of the gods.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000393</LineId>
+    </Text>
 
-      <!-- Specialist AE-FiresafetyAllShrines-C -->
-      <!-- Title -->
-      <Text>
-        <Text>Blessed Vigiles</Text>
-        <LineId>1600000388</LineId> <!-- <GUID>1600000388</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>Has himself blessed before every deployment to a fire.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000389</LineId>
-      </Text>
+    <!-- Specialist AE-HealthAllShrines-C -->
+    <!-- Title -->
+    <Text>
+      <Text>Smelling Shrine Visitor</Text>
+      <LineId>1600000396</LineId> <!-- <GUID>1600000396</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Hopes for a divine blessing to remove her smell.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000397</LineId>
+    </Text>
 
-      <!-- Specialist AE-HappinessAllShrines-C -->
-      <!-- Title -->
-      <Text>
-        <Text>Blessed Custodes</Text>
-        <LineId>1600000392</LineId> <!-- <GUID>1600000392</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>Keeps the Streets safe with the blessing of the gods.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000393</LineId>
-      </Text>
+    <!-- Specialist AE-GoodsCeresShrine-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Traveling Worker of Ceres</Text>
+      <LineId>1600000357</LineId> <!-- <GUID>1600000353</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Chosen by Ceres to assist at her hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000358</LineId>
+    </Text>
 
-      <!-- Specialist AE-HealthAllShrines-C -->
-      <!-- Title -->
-      <Text>
-        <Text>Smelling Shrine Visitor</Text>
-        <LineId>1600000396</LineId> <!-- <GUID>1600000396</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>Hopes for a divine blessing to remove her smell.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000397</LineId>
-      </Text>
+    <!-- Specialist AE-GoodsCernunnosShrine-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Traveling Worker of Cernunnos</Text>
+      <LineId>1600000361</LineId> <!-- <GUID>1600000361</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Chosen by Cernunnos to assist at his hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000362</LineId>
+    </Text>
 
-    </Group>
+    <!-- Specialist AE-GoodsEponaShrine-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Traveling Worker of Epona</Text>
+      <LineId>1600000365</LineId> <!-- <GUID>1600000365</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Chosen by Epona to assist at her hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000366</LineId>
+    </Text>
 
-    <!-- Epic Specialists -->
-    <Group>
-      <!-- Specialist AE-GoodsCeresShrine-E -->
-      <!-- Title -->
-      <Text>
-        <Text>Traveling Worker of Ceres</Text>
-        <LineId>1600000357</LineId> <!-- <GUID>1600000353</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>Chosen by Ceres to assist at her hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000358</LineId>
-      </Text>
+    <!-- Specialist AE-GoodsMarsShrine-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Traveling Worker of Mars</Text>
+      <LineId>1600000369</LineId> <!-- <GUID>1600000369</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Chosen by Mars to assist at his hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000370</LineId>
+    </Text>
 
-      <!-- Specialist AE-GoodsCernunnosShrine-E -->
-      <!-- Title -->
-      <Text>
-        <Text>Traveling Worker of Cernunnos</Text>
-        <LineId>1600000361</LineId> <!-- <GUID>1600000361</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>Chosen by Cernunnos to assist at his hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000362</LineId>
-      </Text>
+    <!-- Specialist AE-GoodsMercuryShrine-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Traveling Worker of Mercury-Lugus</Text>
+      <LineId>1600000373</LineId> <!-- <GUID>1600000373</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Chosen by Mercury-Lugus to assist at his hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;For Mercury-Lugus these are Gold and Silver.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000374</LineId>
+    </Text>
 
-      <!-- Specialist AE-GoodsEponaShrine-E -->
-      <!-- Title -->
-      <Text>
-        <Text>Traveling Worker of Epona</Text>
-        <LineId>1600000365</LineId> <!-- <GUID>1600000365</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>Chosen by Epona to assist at her hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000366</LineId>
-      </Text>
+    <!-- Specialist AE-GoodsMinervaShrine-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Traveling Worker of Minerva</Text>
+      <LineId>1600000377</LineId> <!-- <GUID>1600000377</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Chosen by Minerva to assist at her hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000378</LineId>
+    </Text>
 
-      <!-- Specialist AE-GoodsMarsShrine-E -->
-      <!-- Title -->
-      <Text>
-        <Text>Traveling Worker of Mars</Text>
-        <LineId>1600000369</LineId> <!-- <GUID>1600000369</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>Chosen by Mars to assist at his hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000370</LineId>
-      </Text>
+    <!-- Specialist AE-GoodsNeptuneShrine-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Traveling Worker of Neptune</Text>
+      <LineId>1600000381</LineId> <!-- <GUID>1600000381</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Chosen by Neptune to assist at his hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000382</LineId>
+    </Text>
 
-      <!-- Specialist AE-GoodsMercuryShrine-E -->
-      <!-- Title -->
-      <Text>
-        <Text>Traveling Worker of Mercury-Lugus</Text>
-        <LineId>1600000373</LineId> <!-- <GUID>1600000373</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>Chosen by Mercury-Lugus to assist at his hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;For Mercury-Lugus these are Gold and Silver.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000374</LineId>
-      </Text>
+    <!-- Specialist AE-MajorCeresShrine-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Blessed Follower of Ceres</Text>
+      <LineId>1600000439</LineId> <!-- <GUID>1600000439</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>She has found the blessing of Ceres and manifests it at any shrine of her on the Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000440</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>Have at least 5 Shrines of Ceres active on this Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000441</LineId>
+    </Text>
 
-      <!-- Specialist AE-GoodsMinervaShrine-E -->
-      <!-- Title -->
-      <Text>
-        <Text>Traveling Worker of Minerva</Text>
-        <LineId>1600000377</LineId> <!-- <GUID>1600000377</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>Chosen by Minerva to assist at her hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000378</LineId>
-      </Text>
+    <!-- Specialist AE-MajorCernunnosShrine-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Blessed Journeying Druid of Cernunnos</Text>
+      <LineId>1600000446</LineId> <!-- <GUID>1600000446</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>He brings the blessing of Cernunnos and manifests it at any shrine of him on the Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000447</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>Have at least 5 Shrines of Cernunnos active on this Island.</Text>
+      <LineId>1600000448</LineId>
+    </Text>
 
-      <!-- Specialist AE-GoodsNeptuneShrine-E -->
-      <!-- Title -->
-      <Text>
-        <Text>Traveling Worker of Neptune</Text>
-        <LineId>1600000381</LineId> <!-- <GUID>1600000381</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>Chosen by Neptune to assist at his hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000382</LineId>
-      </Text>
+    <!-- Specialist AE-MajorEponaShrine-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Blessed Journeying Druid of Epona</Text>
+      <LineId>1600000453</LineId> <!-- <GUID>1600000453</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>He brings the blessing of Epona and manifests it at any shrine of her on the Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000454</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>Have at least 5 Shrines of Epona active on this Island.</Text>
+      <LineId>1600000455</LineId>
+    </Text>
 
-    </Group>
+    <!-- Specialist AE-MajorMarsShrine-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Blessed Follower of Mars</Text>
+      <LineId>1600000460</LineId> <!-- <GUID>1600000460</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>She has found the blessing of Mars and manifests it at any shrine of her on the Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000461</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>Have at least 5 Shrines of Mars active on this Island.</Text>
+      <LineId>1600000462</LineId>
+    </Text>
 
-    <!-- Legendary Specialists -->
-    <Group>
+    <!-- Specialist AE-MajorMercuryShrine-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Blessed Follower of Mercury-Lugus</Text>
+      <LineId>1600000467</LineId> <!-- <GUID>1600000467</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>She has found the blessing of Mercury-Lugus and manifests it at any shrine of her on the Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000468</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>Have at least 5 Shrines of Mercury-Lugus active on this Island.</Text>
+      <LineId>1600000469</LineId>
+    </Text>
 
-      <!-- Specialist AE-MajorCeresShrine-L -->
-      <!-- Title -->
-      <Text>
-        <Text>Blessed Follower of Ceres</Text>
-        <LineId>1600000439</LineId> <!-- <GUID>1600000439</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>She has found the blessing of Ceres and manifests it at any shrine of her on the Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000440</LineId>
-      </Text>
-      <!-- Boosted Hint -->
-      <Text>
-        <Text>Have at least 5 Shrines of Ceres active on this Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000441</LineId>
-      </Text>
+    <!-- Specialist AE-MajorMinervaShrine-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Blessed Follower of Minerva</Text>
+      <LineId>1600000474</LineId> <!-- <GUID>1600000474</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>She has found the blessing of Minerva and manifests it at any shrine of her on the Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000475</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>Have at least 5 Shrines of Minerva active on this Island.</Text>
+      <LineId>1600000476</LineId>
+    </Text>
 
-      <!-- Specialist AE-MajorCernunnosShrine-L -->
-      <!-- Title -->
-      <Text>
-        <Text>Blessed Journeying Druid of Cernunnos</Text>
-        <LineId>1600000446</LineId> <!-- <GUID>1600000446</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>He brings the blessing of Cernunnos and manifests it at any shrine of him on the Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000447</LineId>
-      </Text>
-      <!-- Boosted Hint -->
-      <Text>
-        <Text>Have at least 5 Shrines of Cernunnos active on this Island.</Text>
-        <LineId>1600000448</LineId>
-      </Text>
-
-      <!-- Specialist AE-MajorEponaShrine-L -->
-      <!-- Title -->
-      <Text>
-        <Text>Blessed Journeying Druid of Epona</Text>
-        <LineId>1600000453</LineId> <!-- <GUID>1600000453</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>He brings the blessing of Epona and manifests it at any shrine of her on the Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000454</LineId>
-      </Text>
-      <!-- Boosted Hint -->
-      <Text>
-        <Text>Have at least 5 Shrines of Epona active on this Island.</Text>
-        <LineId>1600000455</LineId>
-      </Text>
-
-      <!-- Specialist AE-MajorMarsShrine-L -->
-      <!-- Title -->
-      <Text>
-        <Text>Blessed Follower of Mars</Text>
-        <LineId>1600000460</LineId> <!-- <GUID>1600000460</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>She has found the blessing of Mars and manifests it at any shrine of her on the Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000461</LineId>
-      </Text>
-      <!-- Boosted Hint -->
-      <Text>
-        <Text>Have at least 5 Shrines of Mars active on this Island.</Text>
-        <LineId>1600000462</LineId>
-      </Text>
-
-      <!-- Specialist AE-MajorMercuryShrine-L -->
-      <!-- Title -->
-      <Text>
-        <Text>Blessed Follower of Mercury-Lugus</Text>
-        <LineId>1600000467</LineId> <!-- <GUID>1600000467</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>She has found the blessing of Mercury-Lugus and manifests it at any shrine of her on the Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000468</LineId>
-      </Text>
-      <!-- Boosted Hint -->
-      <Text>
-        <Text>Have at least 5 Shrines of Mercury-Lugus active on this Island.</Text>
-        <LineId>1600000469</LineId>
-      </Text>
-
-      <!-- Specialist AE-MajorMinervaShrine-L -->
-      <!-- Title -->
-      <Text>
-        <Text>Blessed Follower of Minerva</Text>
-        <LineId>1600000474</LineId> <!-- <GUID>1600000474</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>She has found the blessing of Minerva and manifests it at any shrine of her on the Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000475</LineId>
-      </Text>
-      <!-- Boosted Hint -->
-      <Text>
-        <Text>Have at least 5 Shrines of Minerva active on this Island.</Text>
-        <LineId>1600000476</LineId>
-      </Text>
-
-      <!-- Specialist AE-MajorNeptuneShrine-L -->
-      <!-- Title -->
-      <Text>
-        <Text>Blessed Follower of Neptune</Text>
-        <LineId>1600000481</LineId> <!-- <GUID>1600000481</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-        <Text>She has found the blessing of Neptune and manifests it at any shrine of her on the Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
-        <LineId>1600000482</LineId>
-      </Text>
-      <!-- Boosted Hint -->
-      <Text>
-        <Text>Have at least 5 Shrines of Neptune active on this Island.</Text>
-        <LineId>1600000483</LineId>
-      </Text>
-
-    </Group>
-
+    <!-- Specialist AE-MajorNeptuneShrine-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Blessed Follower of Neptune</Text>
+      <LineId>1600000481</LineId> <!-- <GUID>1600000481</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>She has found the blessing of Neptune and manifests it at any shrine of her on the Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000482</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>Have at least 5 Shrines of Neptune active on this Island.</Text>
+      <LineId>1600000483</LineId>
+    </Text>
+    
   </ModOp>
 </ModOps>
