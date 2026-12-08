@@ -102,6 +102,7 @@
             </Targets>
             <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
             <HideInGovernorsBar>1</HideInGovernorsBar>
+            <EffectIconCategory>DoublePositive</EffectIconCategory>
           </Effect>
           <Text>
             <OasisId>1600000365</OasisId>
