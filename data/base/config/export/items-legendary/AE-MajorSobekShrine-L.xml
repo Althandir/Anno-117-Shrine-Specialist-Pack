@@ -1,0 +1,274 @@
+<ModOps>
+  <!-- Item Definition GUID:1600001328 - 1600001334 | LineID:1600001328 - 1600001330  -->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="106410">
+      <Asset>
+        <Template>ItemWithBoost</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001328</GUID>
+            <Name>Specialist AE-MajorSobekShrine-L</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/MajorSobekShrine.png</IconFilename>
+            <InfoDescription>1600001329</InfoDescription>
+          </Standard>
+          <Effect>
+            <EffectScope>ObjectsInArea</EffectScope>
+            <SourceCategory>Item</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600001329</GUID>
+              </Item>
+            </Buffs>
+            <Targets> <!-- Targets of Buff -->
+              <Item>
+                <GUID>82493</GUID>
+              </Item>
+            </Targets>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Item>
+            <Niche>Religion</Niche>
+            <TradePrice><ModValue Insert="$TradePrice_Legendary"/></TradePrice>
+            <BarkPool>83297</BarkPool>
+            <Rarity>Legendary</Rarity>
+            <Origin>DLC03</Origin>
+          </Item>
+          <Locked>
+            <DefaultLockedState>0</DefaultLockedState>
+          </Locked>
+          <Text>
+            <OasisId>1600001328</OasisId>
+          </Text>
+
+          <ItemWithBoost>
+            <!-- Condition - 750 different Deity Goods in Storage -->
+            <BoostCondition>
+              <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+              <Values>
+                <PreConditionList>
+                  <Condition>
+                    <Template>ConditionPlayerCounter</Template>
+                    <Values>
+                      <Condition/>
+                      <ConditionPlayerCounter>
+                        <PlayerCounter>GoodsInStock</PlayerCounter>
+                        <Context>153804</Context>
+                        <CounterAmount>750</CounterAmount>
+                        <CounterScope>Area</CounterScope>
+                      </ConditionPlayerCounter>
+                      <ConditionLocationProps/>
+                      <ConditionCounterProps/>
+                      <ConditionPropsComparable/>
+                      <ConditionPropsExaminableObjects/>
+                    </Values>
+                  </Condition>
+                </PreConditionList>
+              </Values>
+            </BoostCondition>
+            <BoostBuffs>
+              <Item>
+                <GUID>1600001332</GUID>
+              </Item>
+            </BoostBuffs>
+            <BoostHint>1600001330</BoostHint>
+          </ItemWithBoost>
+
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+  <!-- Buff Definitions-->
+  <Group>
+    <!-- Normal Definition -->
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001329</GUID>
+            <Name>Specialist AE-MajorSobekShrine-L BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/MajorSobekShrine.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600001328</OasisId>
+          </Text>
+          <BuildingUpgrade>
+            <AdditionalFunctionalEffect>1600001330</AdditionalFunctionalEffect>
+          </BuildingUpgrade>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="135498">
+      <Asset>
+        <Template>Effect</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001330</GUID>
+            <Name>Specialist AE-MajorSobekShrine-L FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/MajorSobekShrine.png</IconFilename>
+          </Standard>
+          <Effect>
+            <EffectScope>StreetDistance</EffectScope>
+            <SourceCategory>Adjacency</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600001331</GUID>
+              </Item>
+            </Buffs>
+            <Targets>
+              <Item>
+                <GUID>43097</GUID>
+              </Item>
+            </Targets>
+            <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Text>
+            <OasisId>1600001328</OasisId>
+          </Text>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001331</GUID>
+            <Name>Specialist AE-MajorSobekShrine-L FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/MajorSobekShrine.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600001328</OasisId>
+          </Text>
+          <BuildingUpgrade>
+            <AdditionalAttributes>
+              <Belief>
+                <AmountOrPercent>
+                  <Value><ModValue Insert="$ShrineDeity_Legendary_BuffValue_NonBoosted"/></Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Belief>
+              <FireSafety>
+                <AmountOrPercent>
+                  <Value><ModValue Insert="$ShrineDeity_Legendary_BuffValue_NonBoosted"/></Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </FireSafety>
+            </AdditionalAttributes>
+          </BuildingUpgrade>
+          <Buff>
+            <SourceCategory>Adjacency</SourceCategory>
+          </Buff>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+  <Group>
+    <!-- Boosted Definition -->
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001332</GUID>
+            <Name>Specialist AE-MajorSobekShrine-L Boosted BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/MajorSobekShrine.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600001328</OasisId>
+          </Text>
+          <BuildingUpgrade>
+            <AdditionalFunctionalEffect>1600001333</AdditionalFunctionalEffect>
+          </BuildingUpgrade>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="135498">
+      <Asset>
+        <Template>Effect</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001333</GUID>
+            <Name>Specialist AE-MajorSobekShrine-L Boosted FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/MajorSobekShrine.png</IconFilename>
+          </Standard>
+          <Effect>
+            <EffectScope>StreetDistance</EffectScope>
+            <SourceCategory>Adjacency</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600001334</GUID>
+              </Item>
+            </Buffs>
+            <Targets>
+              <Item>
+                <GUID>43097</GUID>
+              </Item>
+            </Targets>
+            <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Text>
+            <OasisId>1600001328</OasisId>
+          </Text>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001334</GUID>
+            <Name>Specialist AE-MajorSobekShrine-L Boosted FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/MajorSobekShrine.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600001328</OasisId>
+          </Text>
+
+          <BuildingUpgrade>
+            <AdditionalAttributes>
+              <Belief>
+                <AmountOrPercent>
+                  <Value><ModValue Insert="$ShrineDeity_Legendary_BuffValue_Boosted"/></Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Belief>
+              <FireSafety>
+                <AmountOrPercent>
+                  <Value><ModValue Insert="$ShrineDeity_Legendary_BuffValue_Boosted"/></Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </FireSafety>
+              <Prestige>
+                <AmountOrPercent>
+                  <Value><ModValue Insert="$ShrineDeity_Legendary_PrestigeBuffValue_Boosted"/></Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Prestige>
+            </AdditionalAttributes>
+          </BuildingUpgrade>
+          <Buff>
+            <SourceCategory>Adjacency</SourceCategory>
+          </Buff>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+</ModOps>
+

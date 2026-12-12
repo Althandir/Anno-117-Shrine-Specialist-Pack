@@ -1,30 +1,33 @@
 <ModOps>
-<!-- Add to RewardPools -->
-<!-- RewardList Religion Rare -->
-<Group>
+  <!-- Add to RewardPools -->
+  <!-- RewardList Religion Rare -->
+  <Group>
     <ModOp Type="add" GUID="121866" Path="/Values/RewardPool/ItemsPool">
-    <Item>
+      <Item>
         <ItemLink>1600000329</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000333</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000337</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000341</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000345</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000349</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000353</ItemLink>
-    </Item>
+      </Item>
+      <Item>
+        <ItemLink>1600001342</ItemLink>
+      </Item>
     </ModOp>
-</Group>
+  </Group>
 
 </ModOps>

@@ -1,30 +1,33 @@
 <ModOps>
-<!-- Add to RewardPools -->
-<!-- RewardList Religion Epic -->
-<Group>
+  <!-- Add to RewardPools -->
+  <!-- RewardList Religion Epic -->
+  <Group>
     <ModOp Type="add" GUID="121867" Path="/Values/RewardPool/ItemsPool">
-    <Item>
+      <Item>
         <ItemLink>1600000357</ItemLink>
-    </Item>   
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000361</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000365</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000369</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000373</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000377</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000381</ItemLink>
-    </Item>
+      </Item>
+      <Item>
+        <ItemLink>1600001346</ItemLink>
+      </Item>
     </ModOp>
-</Group>
+  </Group>
 
 </ModOps>

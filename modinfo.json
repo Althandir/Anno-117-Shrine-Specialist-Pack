@@ -88,25 +88,23 @@
     },
     "ShrineDeity_Rare_BuffValue":
     { 
-      "label": "Value for all Buff granted by Rare Shrine Specialists. Info: Value is Doubled for Deities only giving one Attribute (e.g Mercury's Shrine Buff)",
+      "label": "Base Attribute from Rare Shrine Specialists | Doubled for single Attribute",
       "default": "0.5"
     },
     "ShrineDeity_Legendary_BuffValue_NonBoosted":
     {
-      "label": "Value for all Buff granted by Legendary Shrine Specialists. Info: Value is Doubled for Deities only giving one Attribute (e.g Mercury's Shrine Buff)",
+      "label": "Base Attribute from Legendary Shrine Specialists | Doubled for single Attribute",
       "default": "0.5"
     },
     "ShrineDeity_Legendary_BuffValue_Boosted":
     {
+      "label": "Attributes from Legendary Shrine Specialists Boosted",
       "default": "1.0"
     },
-    "ShrineDeity_Legendary_MaintenanceBuff_NonBoosted":
+    "ShrineDeity_Legendary_PrestigeBuffValue_Boosted":
     {
-      "default": "-50"
-    },
-    "ShrineDeity_Legendary_MaintenanceBuff_Boosted":
-    {
-      "default": "-100"
+      "label": "Prestige from Legendary Shrine Boosted",
+      "default": "1.0"
     },
     "ShrineDeity_Epic_Productivity_Amount":
     {

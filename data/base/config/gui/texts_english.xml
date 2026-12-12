@@ -5,11 +5,11 @@
     <!-- Title -->
     <Text>
       <Text>Follower of Ceres</Text>
-      <LineId>1600000329</LineId> <!-- <GUID>1600000329</GUID> -->
+      <LineId>1600000329</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Prays at the shrine to find the blessing of Ceres.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Prays at the shrine to find the blessing of Ceres.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000330</LineId>
     </Text>
 
@@ -17,11 +17,11 @@
     <!-- Title -->
     <Text>
       <Text>Follower of Cernunnos</Text>
-      <LineId>1600000333</LineId> <!-- <GUID>1600000333</GUID> -->
+      <LineId>1600000333</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Prays at the shrine to find the blessing of Cernunnos.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Prays at the shrine to find the blessing of Cernunnos.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000334</LineId>
     </Text>
 
@@ -29,11 +29,11 @@
     <!-- Title -->
     <Text>
       <Text>Follower of Epona</Text>
-      <LineId>1600000337</LineId> <!-- <GUID>1600000337</GUID> -->
+      <LineId>1600000337</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Prays at the shrine to find the blessing of Epona.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Prays at the shrine to find the blessing of Epona.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000338</LineId>
     </Text>
 
@@ -41,11 +41,11 @@
     <!-- Title -->
     <Text>
       <Text>Follower of Mars</Text>
-      <LineId>1600000341</LineId> <!-- <GUID>1600000341</GUID> -->
+      <LineId>1600000341</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Prays at the shrine to find the blessing of Mars.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Prays at the shrine to find the blessing of Mars.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000342</LineId>
     </Text>
 
@@ -53,11 +53,11 @@
     <!-- Title -->
     <Text>
       <Text>Follower of Mercury-Lugus</Text>
-      <LineId>1600000345</LineId> <!-- <GUID>1600000345</GUID> -->
+      <LineId>1600000345</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Prays at the shrine to find the blessing of Mercury-Lugus.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Prays at the shrine to find the blessing of Mercury-Lugus.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000346</LineId>
     </Text>
 
@@ -65,11 +65,11 @@
     <!-- Title -->
     <Text>
       <Text>Follower of Minerva</Text>
-      <LineId>1600000349</LineId> <!-- <GUID>1600000349</GUID> -->
+      <LineId>1600000349</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Prays at the shrine to find the blessing of Minerva.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Prays at the shrine to find the blessing of Minerva.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000350</LineId>
     </Text>
 
@@ -77,11 +77,11 @@
     <!-- Title -->
     <Text>
       <Text>Follower of Neptune</Text>
-      <LineId>1600000353</LineId> <!-- <GUID>1600000353</GUID> -->
+      <LineId>1600000353</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Prays at the shrine to find the blessing of Neptune.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Prays at the shrine to find the blessing of Neptune.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000354</LineId>
     </Text>
 
@@ -89,11 +89,11 @@
     <!-- Title -->
     <Text>
       <Text>Blessed Vigiles</Text>
-      <LineId>1600000388</LineId> <!-- <GUID>1600000388</GUID> -->
+      <LineId>1600000388</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Has himself blessed before every deployment to a fire.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Has himself blessed before every deployment to a fire.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000389</LineId>
     </Text>
 
@@ -101,11 +101,11 @@
     <!-- Title -->
     <Text>
       <Text>Blessed Custodes</Text>
-      <LineId>1600000392</LineId> <!-- <GUID>1600000392</GUID> -->
+      <LineId>1600000392</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Keeps the Streets safe with the blessing of the gods.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Keeps the Streets safe with the blessing of the gods.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000393</LineId>
     </Text>
 
@@ -113,11 +113,11 @@
     <!-- Title -->
     <Text>
       <Text>Smelling Shrine Visitor</Text>
-      <LineId>1600000396</LineId> <!-- <GUID>1600000396</GUID> -->
+      <LineId>1600000396</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Hopes for a divine blessing to remove her smell.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Hopes for a divine blessing to remove her smell.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000397</LineId>
     </Text>
 
@@ -125,11 +125,11 @@
     <!-- Title -->
     <Text>
       <Text>Traveling Worker of Ceres</Text>
-      <LineId>1600000357</LineId> <!-- <GUID>1600000353</GUID> -->
+      <LineId>1600000357</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Chosen by Ceres to assist at her hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Chosen by Ceres to assist at her hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000358</LineId>
     </Text>
 
@@ -137,11 +137,11 @@
     <!-- Title -->
     <Text>
       <Text>Traveling Worker of Cernunnos</Text>
-      <LineId>1600000361</LineId> <!-- <GUID>1600000361</GUID> -->
+      <LineId>1600000361</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Chosen by Cernunnos to assist at his hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Chosen by Cernunnos to assist at his hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000362</LineId>
     </Text>
 
@@ -149,11 +149,11 @@
     <!-- Title -->
     <Text>
       <Text>Traveling Worker of Epona</Text>
-      <LineId>1600000365</LineId> <!-- <GUID>1600000365</GUID> -->
+      <LineId>1600000365</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Chosen by Epona to assist at her hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Chosen by Epona to assist at her hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000366</LineId>
     </Text>
 
@@ -161,11 +161,11 @@
     <!-- Title -->
     <Text>
       <Text>Traveling Worker of Mars</Text>
-      <LineId>1600000369</LineId> <!-- <GUID>1600000369</GUID> -->
+      <LineId>1600000369</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Chosen by Mars to assist at his hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Chosen by Mars to assist at his hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000370</LineId>
     </Text>
 
@@ -173,11 +173,11 @@
     <!-- Title -->
     <Text>
       <Text>Traveling Worker of Mercury-Lugus</Text>
-      <LineId>1600000373</LineId> <!-- <GUID>1600000373</GUID> -->
+      <LineId>1600000373</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Chosen by Mercury-Lugus to assist at his hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;For Mercury-Lugus these are Gold and Silver.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Chosen by Mercury-Lugus to assist at his hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;For Mercury-Lugus these are Gold and Silver.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000374</LineId>
     </Text>
 
@@ -185,11 +185,11 @@
     <!-- Title -->
     <Text>
       <Text>Traveling Worker of Minerva</Text>
-      <LineId>1600000377</LineId> <!-- <GUID>1600000377</GUID> -->
+      <LineId>1600000377</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Chosen by Minerva to assist at her hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Chosen by Minerva to assist at her hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000378</LineId>
     </Text>
 
@@ -197,11 +197,11 @@
     <!-- Title -->
     <Text>
       <Text>Traveling Worker of Neptune</Text>
-      <LineId>1600000381</LineId> <!-- <GUID>1600000381</GUID> -->
+      <LineId>1600000381</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Chosen by Neptune to assist at his hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Chosen by Neptune to assist at his hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000382</LineId>
     </Text>
 
@@ -209,16 +209,16 @@
     <!-- Title -->
     <Text>
       <Text>Blessed Follower of Ceres</Text>
-      <LineId>1600000439</LineId> <!-- <GUID>1600000439</GUID> -->
+      <LineId>1600000439</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>She has found the blessing of Ceres and manifests it at any shrine of her on the Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>She has found the blessing of Ceres and manifests it at any shrine of her on the Island.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000440</LineId>
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Have at least 5 Shrines of Ceres active on this Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Prepares a festival in the name of Ceres. (750 Talentum of Ceres Goods in Storage)</Text>
       <LineId>1600000441</LineId>
     </Text>
 
@@ -226,16 +226,16 @@
     <!-- Title -->
     <Text>
       <Text>Blessed Journeying Druid of Cernunnos</Text>
-      <LineId>1600000446</LineId> <!-- <GUID>1600000446</GUID> -->
+      <LineId>1600000446</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>He brings the blessing of Cernunnos and manifests it at any shrine of him on the Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>He brings the blessing of Cernunnos and manifests it at any shrine of him on the Island.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000447</LineId>
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Have at least 5 Shrines of Cernunnos active on this Island.</Text>
+      <Text>Prepares a festival in the name of Cernunnos. (750 Talentum of Cernunnos Goods in Storage)</Text>
       <LineId>1600000448</LineId>
     </Text>
 
@@ -243,16 +243,16 @@
     <!-- Title -->
     <Text>
       <Text>Blessed Journeying Druid of Epona</Text>
-      <LineId>1600000453</LineId> <!-- <GUID>1600000453</GUID> -->
+      <LineId>1600000453</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>He brings the blessing of Epona and manifests it at any shrine of her on the Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>He brings the blessing of Epona and manifests it at any shrine of her on the Island.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000454</LineId>
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Have at least 5 Shrines of Epona active on this Island.</Text>
+      <Text>Prepares a festival in the name of Epona. (750 Talentum of Epona Goods in Storage)</Text>
       <LineId>1600000455</LineId>
     </Text>
 
@@ -260,16 +260,16 @@
     <!-- Title -->
     <Text>
       <Text>Blessed Follower of Mars</Text>
-      <LineId>1600000460</LineId> <!-- <GUID>1600000460</GUID> -->
+      <LineId>1600000460</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>She has found the blessing of Mars and manifests it at any shrine of her on the Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>She has found the blessing of Mars and manifests it at any shrine of her on the Island.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000461</LineId>
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Have at least 5 Shrines of Mars active on this Island.</Text>
+      <Text>Prepares a festival in the name of Mars. (750 Talentum of Mars Goods in Storage)</Text>
       <LineId>1600000462</LineId>
     </Text>
 
@@ -277,16 +277,16 @@
     <!-- Title -->
     <Text>
       <Text>Blessed Follower of Mercury-Lugus</Text>
-      <LineId>1600000467</LineId> <!-- <GUID>1600000467</GUID> -->
+      <LineId>1600000467</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>She has found the blessing of Mercury-Lugus and manifests it at any shrine of her on the Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>She has found the blessing of Mercury-Lugus and manifests it at any shrine of her on the Island.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000468</LineId>
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Have at least 5 Shrines of Mercury-Lugus active on this Island.</Text>
+      <Text>Prepares a festival in the name of Mercury-Lugus. (750 Talentum of Mercury Goods in Storage. These are Gold and Silver.)</Text>
       <LineId>1600000469</LineId>
     </Text>
 
@@ -294,16 +294,16 @@
     <!-- Title -->
     <Text>
       <Text>Blessed Follower of Minerva</Text>
-      <LineId>1600000474</LineId> <!-- <GUID>1600000474</GUID> -->
+      <LineId>1600000474</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>She has found the blessing of Minerva and manifests it at any shrine of her on the Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>She has found the blessing of Minerva and manifests it at any shrine of her on the Island.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000475</LineId>
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Have at least 5 Shrines of Minerva active on this Island.</Text>
+      <Text>Prepares a festival in the name of Minerva. (750 Talentum of Minerva Goods in Storage)</Text>
       <LineId>1600000476</LineId>
     </Text>
 
@@ -311,18 +311,93 @@
     <!-- Title -->
     <Text>
       <Text>Blessed Follower of Neptune</Text>
-      <LineId>1600000481</LineId> <!-- <GUID>1600000481</GUID> -->
+      <LineId>1600000481</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>She has found the blessing of Neptune and manifests it at any shrine of her on the Island.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>She has found the blessing of Neptune and manifests it at any shrine of her on the Island.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000482</LineId>
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Have at least 5 Shrines of Neptune active on this Island.</Text>
+      <Text>Prepares a festival in the name of Neptune. (750 Talentum of Neptune Goods in Storage)</Text>
       <LineId>1600000483</LineId>
     </Text>
     
+    <!-- Specialist AE-MajorIsisShrine-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Shrine Guardian of Isis</Text>
+      <LineId>1600001321</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Protector of the ancient faith of Isis.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001322</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>Prepares a festival in the name of Isis. (750 Talentum of Isis Goods in Storage)</Text>
+      <LineId>1600001323</LineId>
+    </Text>
+
+    <!-- Specialist AE-MajorSobekShrine-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Shrine Guardian of Sobek</Text>
+      <LineId>1600001328</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Protector of the ancient faith of Sobek.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001329</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>Prepares a festival in the name of Sobek. (750 Talentum of Sobek Goods in Storage)</Text>
+      <LineId>1600001330</LineId>
+    </Text>
+
+    <!-- Specialist AE-MajorThothShrine-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Shrine Guardian of Thoth</Text>
+      <LineId>1600001335</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Protector of the ancient faith of Thoth.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001336</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>Prepares a festival in the name of Thoth. (750 Talentum of Thoth Goods in Storage)</Text>
+      <LineId>1600001337</LineId>
+    </Text>
+
+    <!-- Specialist AE-EgyptianShrine-R -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder]</Text>
+      <LineId>1600001342</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Inspired by old egyptian gods.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001343</LineId>
+    </Text>
+
+    <!-- Specialist AE-Sphinx-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], Successor of the Sphinx</Text>
+      <LineId>1600001346</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Respect her authority."&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001347</LineId>
+    </Text>
+
   </ModOp>
 </ModOps>
