@@ -129,7 +129,7 @@
           <FactoryUpgrade>
             <ProductivityUpgrade>
               <Value><ModValue Insert="$ShrineDeity_Epic_Productivity_Amount"/></Value>
-              <Percental>1</Percental>
+              <Percental>0</Percental>
             </ProductivityUpgrade>
           </FactoryUpgrade>
           <MaintenanceUpgrade>
