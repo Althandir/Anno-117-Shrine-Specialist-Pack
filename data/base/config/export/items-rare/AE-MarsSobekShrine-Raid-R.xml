@@ -23,6 +23,9 @@
               <Item>
                 <GUID>82495</GUID>
               </Item>
+              <Item>
+                <GUID>153804</GUID>
+              </Item>
             </Targets>
             <HideInGovernorsBar>1</HideInGovernorsBar>
           </Effect>
