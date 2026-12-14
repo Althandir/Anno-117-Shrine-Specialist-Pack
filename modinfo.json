@@ -68,49 +68,57 @@
   {
     "TradePrice_Common":
     {
+      "label": "Tradeprice Common Specialists",
       "default": "3500"
     },
     "TradePrice_Rare":
     {
+      "label": "Tradeprice Rare Specialists",
       "default": "17500"
     },
     "TradePrice_Epic":
     {
+      "label": "Tradeprice Epic Specialists",
       "default": "250000"
     },
     "TradePrice_Legendary":
     {
+      "label": "Tradeprice Legendary Specialists",
       "default": "1000000"
     },
     "Shrine_Common_BuffValue":
     {
+      "label": "Base Attribute from Common Specialists",
       "default": "1"
     },
     "ShrineDeity_Legendary_BuffValue_NonBoosted":
     {
-      "label": "Base Attribute from Legendary Shrine Specialists | Doubled for single Attribute",
+      "label": "Base Attribute from Legendary Specialists | Doubled for single Attribute",
       "default": "0.5"
     },
     "ShrineDeity_Legendary_BuffValue_Boosted":
     {
-      "label": "Attributes from Legendary Shrine Specialists Boosted",
+      "label": "Attributes from Legendary Specialists - Boosted",
       "default": "1.0"
     },
     "ShrineDeity_Legendary_PrestigeBuffValue_Boosted":
     {
-      "label": "Prestige from Legendary Shrine Boosted",
+      "label": "Prestige from Legendary Specialists - Boosted",
       "default": "1.0"
     },
     "ShrineDeity_Epic_Productivity_Amount":
     {
+      "label": "Productivity from Epic Shrine Specialists",
       "default": "25"
     },
     "ShrineDeity_Epic_MaintenanceBuff":
     {
+      "label": "Maintenance-Buff from Epic Shrine Specialists",
       "default": "-33"
     },
     "ShrineDeity_Epic_WFMaintenanceBuff":
     {
+      "label": "Workforce-Buff from Epic Shrine Specialists",
       "default": "-25"
     }
   }
