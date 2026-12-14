@@ -1,278 +1,259 @@
 <ModOps>
-<!-- Item Definition GUID:1600000467 - 1600000473 | LineID:1600000467 - 1600000469  -->
+  <!-- Item Definition GUID:1600000467 - 1600000473 | LineID:1600000467 - 1600000469  -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
         <Template>ItemWithBoost</Template>
         <Values>
-            <Standard>
-                <GUID>1600000467</GUID>
-                <Name>Specialist AE-MajorMercuryShrine-L</Name>
-                <IconFilename>data/base/graphics/icons/Shrine-Pack/MajorMercuryShrine.png</IconFilename>
-                <InfoDescription>1600000468</InfoDescription>
-            </Standard>
-            <Effect>
-                <EffectScope>ObjectsInArea</EffectScope>  
-                <SourceCategory>Item</SourceCategory>
-                <Buffs>
-                    <Item>
-                        <GUID>1600000468</GUID>
-                    </Item>
-                </Buffs>
-                <Targets> <!-- Targets of Buff -->
-                <Item>
-                    <GUID>82496</GUID>
-                </Item>
-                </Targets>
-                <HideInGovernorsBar>1</HideInGovernorsBar>
-            </Effect>
-            <Item>
-                <Niche>Religion</Niche>  
-                <TradePrice><ModValue Insert="$TradePrice_Legendary"/></TradePrice> 
-                <BarkPool>83343</BarkPool> <!-- <GUID>83343</GUID> -->
-                <Rarity>Legendary</Rarity> 
-            </Item>
-            <Locked>
-                <DefaultLockedState>0</DefaultLockedState>
-            </Locked>
-            <Text>
-                <OasisId>1600000467</OasisId>
-            </Text>
+          <Standard>
+            <GUID>1600000467</GUID>
+            <Name>Specialist AE-MajorMercuryShrine-L</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/MajorMercuryShrine.png</IconFilename>
+            <InfoDescription>1600000468</InfoDescription>
+          </Standard>
+          <Effect>
+            <EffectScope>ObjectsInArea</EffectScope>
+            <SourceCategory>Item</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600000468</GUID>
+              </Item>
+            </Buffs>
+            <Targets> <!-- Targets of Buff -->
+              <Item>
+                <GUID>82496</GUID>
+              </Item>
+            </Targets>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Item>
+            <Niche>Religion</Niche>
+            <TradePrice><ModValue Insert="$TradePrice_Legendary"/></TradePrice>
+            <BarkPool>83343</BarkPool>
+            <Rarity>Legendary</Rarity>
+          </Item>
+          <Locked>
+            <DefaultLockedState>0</DefaultLockedState>
+          </Locked>
+          <Text>
+            <OasisId>1600000467</OasisId>
+          </Text>
 
-            <ItemWithBoost>
-                <BoostCondition>
-                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
-                <Values>
-                    <PreConditionList>
-                        <!-- Condition 1 - 5x same Shrine on Area -->
-                        <Condition>
-                            <Template>ConditionObjectCount</Template>
-                            <Values>
-                                <Condition/>
-                                <ConditionObjectCount>
-                                    <Amount>5</Amount>
-                                </ConditionObjectCount>
-                                <ObjectFilter>
-                                    <ObjectGUID>82496</ObjectGUID>
-                                    <ObjectLocations>
-                                        <Template>LocationFilter</Template>
-                                        <Values>
-                                            <LocationFilter>
-                                                <ObjectLocations>
-                                                    <ObjectFilter>
-                                                        <Template>ObjectFilter</Template>
-                                                        <Values>
-                                                            <ObjectFilter>
-                                                                <UseContextObjects>1</UseContextObjects>
-                                                            </ObjectFilter>
-                                                        </Values>
-                                                    </ObjectFilter>
-                                                </ObjectLocations>
-                                            </LocationFilter>
-                                        </Values>
-                                    </ObjectLocations>
-                                </ObjectFilter>
-                            </Values>
-                        </Condition>
-                    </PreConditionList>
-                </Values>
-                </BoostCondition>
-                <BoostBuffs>
-                <Item>
-                    <GUID>1600000471</GUID>
-                </Item>
-                </BoostBuffs>
-                <BoostHint>1600000469</BoostHint>
-            </ItemWithBoost>
+          <ItemWithBoost>
+            <BoostCondition>
+              <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+              <Values>
+                <PreConditionList>
+                  <Condition>
+                    <Template>ConditionPlayerCounter</Template>
+                    <Values>
+                      <Condition/>
+                      <ConditionPlayerCounter>
+                        <PlayerCounter>GoodsInStock</PlayerCounter>
+                        <Context>50312</Context> <!-- TODO: Subject to Change as Pool is not used anymore by the game itself. -->
+                        <CounterAmount>750</CounterAmount>
+                        <CounterScope>Area</CounterScope>
+                      </ConditionPlayerCounter>
+                      <ConditionLocationProps/>
+                      <ConditionCounterProps/>
+                      <ConditionPropsComparable/>
+                      <ConditionPropsExaminableObjects/>
+                    </Values>
+                  </Condition>
+                </PreConditionList>
+              </Values>
+            </BoostCondition>
+            <BoostBuffs>
+              <Item>
+                <GUID>1600000471</GUID>
+              </Item>
+            </BoostBuffs>
+            <BoostHint>1600000469</BoostHint>
+          </ItemWithBoost>
 
         </Values>
       </Asset>
     </ModOp>
   </Group>
 
-    <!-- Buff Definitions-->
-    <Group>
+  <!-- Buff Definitions-->
+  <Group>
     <!-- Normal Definition -->
     <ModOp Type="addNextSibling" GUID="80193">
-        <Asset>
-            <Template>BuildingBuff</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000468</GUID>
-                    <Name>Specialist AE-MajorMercuryShrine-L BuildingBuff</Name>
-                    <IconFilename>data/base/graphics/icons/Shrine-Pack/MajorMercuryShrine.png</IconFilename>
-                </Standard>
-                <Text>
-                    <OasisId>1600000467</OasisId>
-                </Text>
-                <BuildingUpgrade>
-                    <AdditionalFunctionalEffect>1600000469</AdditionalFunctionalEffect>
-                </BuildingUpgrade>
-                <Buff>
-                    <SourceCategory>Item</SourceCategory>
-                </Buff>
-                <MaintenanceUpgrade>
-                    <MaintenanceFactorUpgrade>
-                        <Value><ModValue Insert="$ShrineDeity_Legendary_MaintenanceBuff_NonBoosted"/></Value>
-                        <Percental>1</Percental>
-                    </MaintenanceFactorUpgrade>
-                </MaintenanceUpgrade>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000468</GUID>
+            <Name>Specialist AE-MajorMercuryShrine-L BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/MajorMercuryShrine.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000467</OasisId>
+          </Text>
+          <BuildingUpgrade>
+            <AdditionalFunctionalEffect>1600000469</AdditionalFunctionalEffect>
+          </BuildingUpgrade>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+        </Values>
+      </Asset>
     </ModOp>
-    
+
     <ModOp Type="addNextSibling" GUID="135498">
-        <Asset>
-            <Template>Effect</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000469</GUID>
-                    <Name>Specialist AE-MajorMercuryShrine-L FunctionalEffect</Name>
-                    <IconFilename>data/base/graphics/icons/Shrine-Pack/MajorMercuryShrine.png</IconFilename>
-                </Standard>
-                <Effect>
-                    <EffectScope>StreetDistance</EffectScope>
-                    <SourceCategory>Adjacency</SourceCategory>
-                    <Buffs>
-                        <Item>
-                            <GUID>1600000470</GUID>
-                        </Item>
-                    </Buffs>
-                    <Targets>
-                        <Item>
-                            <GUID>43097</GUID>
-                        </Item>
-                    </Targets>
-                    <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
-                    <HideInGovernorsBar>1</HideInGovernorsBar>
-                </Effect>
-                <Text>
-                    <OasisId>1600000467</OasisId>
-                </Text>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>Effect</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000469</GUID>
+            <Name>Specialist AE-MajorMercuryShrine-L FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/MajorMercuryShrine.png</IconFilename>
+          </Standard>
+          <Effect>
+            <EffectScope>StreetDistance</EffectScope>
+            <SourceCategory>Adjacency</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600000470</GUID>
+              </Item>
+            </Buffs>
+            <Targets>
+              <Item>
+                <GUID>43097</GUID>
+              </Item>
+            </Targets>
+            <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Text>
+            <OasisId>1600000467</OasisId>
+          </Text>
+        </Values>
+      </Asset>
     </ModOp>
 
     <ModOp Type="addNextSibling" GUID="80193">
-        <Asset>
-            <Template>BuildingBuff</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000470</GUID>
-                    <Name>Specialist AE-MajorMercuryShrine-L FunctionalEffect BuildingBuff</Name>
-                    <IconFilename>data/base/graphics/icons/Shrine-Pack/MajorMercuryShrine.png</IconFilename>
-                </Standard>
-                <Text>
-                    <OasisId>1600000467</OasisId>
-                </Text>
-                <BuildingUpgrade>
-                    <AdditionalAttributes>
-                        <Money>
-                            <AmountOrPercent>
-                                <Value><ModValue Insert="$ShrineDeity_Legendary_BuffValue_NonBoosted*2"/></Value>
-                                <Percental>0</Percental>
-                            </AmountOrPercent>
-                        </Money>
-                    </AdditionalAttributes>
-                </BuildingUpgrade>
-                <Buff>
-                    <SourceCategory>Adjacency</SourceCategory>
-                </Buff>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000470</GUID>
+            <Name>Specialist AE-MajorMercuryShrine-L FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/MajorMercuryShrine.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000467</OasisId>
+          </Text>
+          <BuildingUpgrade>
+            <AdditionalAttributes>
+              <Money>
+                <AmountOrPercent>
+                  <Value><ModValue Insert="$ShrineDeity_Legendary_BuffValue_NonBoosted*2"/></Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Money>
+            </AdditionalAttributes>
+          </BuildingUpgrade>
+          <Buff>
+            <SourceCategory>Adjacency</SourceCategory>
+          </Buff>
+        </Values>
+      </Asset>
     </ModOp>
-    </Group>
+  </Group>
 
-    <Group>
+  <Group>
     <!-- Boosted Definition -->
     <ModOp Type="addNextSibling" GUID="80193">
-        <Asset>
-            <Template>BuildingBuff</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000471</GUID>
-                    <Name>Specialist AE-MajorMercuryShrine-L Boosted BuildingBuff</Name>
-                    <IconFilename>data/base/graphics/icons/Shrine-Pack/MajorMercuryShrine.png</IconFilename>
-                </Standard>
-                <Text>
-                    <OasisId>1600000467</OasisId>
-                </Text>
-                <BuildingUpgrade>
-                    <AdditionalFunctionalEffect>1600000472</AdditionalFunctionalEffect>
-                </BuildingUpgrade>
-                <Buff>
-                    <SourceCategory>Item</SourceCategory>
-                </Buff>
-                <MaintenanceUpgrade>
-                    <MaintenanceFactorUpgrade>
-                        <Value><ModValue Insert="$ShrineDeity_Legendary_MaintenanceBuff_Boosted"/></Value>
-                        <Percental>1</Percental>
-                    </MaintenanceFactorUpgrade>
-                </MaintenanceUpgrade>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000471</GUID>
+            <Name>Specialist AE-MajorMercuryShrine-L Boosted BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/MajorMercuryShrine.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000467</OasisId>
+          </Text>
+          <BuildingUpgrade>
+            <AdditionalFunctionalEffect>1600000472</AdditionalFunctionalEffect>
+          </BuildingUpgrade>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+        </Values>
+      </Asset>
     </ModOp>
-    
+
     <ModOp Type="addNextSibling" GUID="135498">
-        <Asset>
-            <Template>Effect</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000472</GUID>
-                    <Name>Specialist AE-MajorMercuryShrine-L Boosted FunctionalEffect</Name>
-                    <IconFilename>data/base/graphics/icons/Shrine-Pack/MajorMercuryShrine.png</IconFilename>
-                </Standard>
-                <Effect>
-                    <EffectScope>StreetDistance</EffectScope>
-                    <SourceCategory>Adjacency</SourceCategory>
-                    <Buffs>
-                        <Item>
-                            <GUID>1600000473</GUID>
-                        </Item>
-                    </Buffs>
-                    <Targets>
-                        <Item>
-                            <GUID>43097</GUID>
-                        </Item>
-                    </Targets>
-                    <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
-                    <HideInGovernorsBar>1</HideInGovernorsBar>
-                </Effect>
-                <Text>
-                    <OasisId>1600000467</OasisId>
-                </Text>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>Effect</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000472</GUID>
+            <Name>Specialist AE-MajorMercuryShrine-L Boosted FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/MajorMercuryShrine.png</IconFilename>
+          </Standard>
+          <Effect>
+            <EffectScope>StreetDistance</EffectScope>
+            <SourceCategory>Adjacency</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600000473</GUID>
+              </Item>
+            </Buffs>
+            <Targets>
+              <Item>
+                <GUID>43097</GUID>
+              </Item>
+            </Targets>
+            <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Text>
+            <OasisId>1600000467</OasisId>
+          </Text>
+        </Values>
+      </Asset>
     </ModOp>
 
     <ModOp Type="addNextSibling" GUID="80193">
-        <Asset>
-            <Template>BuildingBuff</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000473</GUID>
-                    <Name>Specialist AE-MajorMercuryShrine-L Boosted FunctionalEffect BuildingBuff</Name>
-                    <IconFilename>data/base/graphics/icons/Shrine-Pack/MajorMercuryShrine.png</IconFilename>
-                </Standard>
-                <Text>
-                    <OasisId>1600000467</OasisId>
-                </Text>
-                <BuildingUpgrade>
-                    <AdditionalAttributes>
-                        <Money>
-                            <AmountOrPercent>
-                                <Value><ModValue Insert="$ShrineDeity_Legendary_BuffValue_Boosted*2"/></Value>
-                                <Percental>0</Percental>
-                            </AmountOrPercent>
-                        </Money>
-                    </AdditionalAttributes>
-                </BuildingUpgrade>
-                <Buff>
-                    <SourceCategory>Adjacency</SourceCategory>
-                </Buff>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000473</GUID>
+            <Name>Specialist AE-MajorMercuryShrine-L Boosted FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/MajorMercuryShrine.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000467</OasisId>
+          </Text>
+          <BuildingUpgrade>
+            <AdditionalAttributes>
+              <Money>
+                <AmountOrPercent>
+                  <Value><ModValue Insert="$ShrineDeity_Legendary_BuffValue_Boosted*2"/></Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Money>
+              <Prestige>
+                <AmountOrPercent>
+                  <Value><ModValue Insert="$ShrineDeity_Legendary_PrestigeBuffValue_Boosted"/></Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Prestige>
+            </AdditionalAttributes>
+          </BuildingUpgrade>
+          <Buff>
+            <SourceCategory>Adjacency</SourceCategory>
+          </Buff>
+        </Values>
+      </Asset>
     </ModOp>
-    </Group>
+  </Group>
 
 </ModOps>
+

@@ -1,0 +1,146 @@
+<ModOps>
+  <!-- Item Definition GUID:1600000341 - 1600000344 | LineID:1600000341 - 1600000342  -->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="106410">
+      <Asset>
+        <Template>Item</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000341</GUID>
+            <Name>Specialist AE-MarsSobekShrine-Raid-R</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-MarsSobekShrine-Raid-R.png</IconFilename>
+            <InfoDescription>1600000342</InfoDescription>
+          </Standard>
+          <Effect>
+            <EffectScope>Radius</EffectScope>
+            <SourceCategory>Item</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600000342</GUID>
+              </Item>
+            </Buffs>
+            <Targets> <!-- Targets of Buff -->
+              <Item>
+                <GUID>82495</GUID>
+              </Item>
+            </Targets>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Item>
+            <Niche>Religion</Niche>
+            <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice>
+            <BarkPool>0</BarkPool>
+            <Rarity>Rare</Rarity>
+          </Item>
+          <Locked>
+            <DefaultLockedState>0</DefaultLockedState>
+          </Locked>
+          <Text>
+            <OasisId>1600000341</OasisId>
+          </Text>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+  <!-- Buff Definitions-->
+  <Group>
+    <!-- Buff Definition -->
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000342</GUID>
+            <Name>Specialist AE-MarsSobekShrine-Raid-R BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-MarsSobekShrine-Raid-R.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000341</OasisId>
+          </Text>
+          <BuildingUpgrade>
+            <AdditionalFunctionalEffect>1600000343</AdditionalFunctionalEffect>
+          </BuildingUpgrade>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="135498">
+      <Asset>
+        <Template>Effect</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000343</GUID>
+            <Name>Specialist AE-MarsSobekShrine-Raid-R FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-MarsSobekShrine-Raid-R.png</IconFilename>
+          </Standard>
+          <Effect>
+            <EffectScope>StreetDistance</EffectScope>
+            <SourceCategory>Adjacency</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600000344</GUID>
+              </Item>
+            </Buffs>
+            <Targets>
+              <Item>
+                <GUID>43097</GUID>
+              </Item>
+            </Targets>
+            <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Text>
+            <OasisId>1600000341</OasisId>
+          </Text>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000344</GUID>
+            <Name>Specialist AE-MarsSobekShrine-Raid-R FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-MarsSobekShrine-Raid-R.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000341</OasisId>
+          </Text>
+          <BuildingUpgrade>
+            <AdditionalAttributes>
+              <Prestige>
+                <AmountOrPercent>
+                  <Value>2</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Prestige>
+              <Belief>
+                <AmountOrPercent>
+                  <Value>2</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Belief>
+              <FireSafety>
+                <AmountOrPercent>
+                  <Value>-1</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </FireSafety>
+            </AdditionalAttributes>
+          </BuildingUpgrade>
+          <Buff>
+            <SourceCategory>Adjacency</SourceCategory>
+          </Buff>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+</ModOps>
+

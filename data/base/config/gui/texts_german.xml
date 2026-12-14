@@ -1,87 +1,87 @@
 <ModOps>
   <ModOp Add="/TextExport/Texts">
 
-    <!-- Specialist AE-MinorCeresShrine-R -->
+    <!-- Specialist AE-RomanShrines-R -->
     <!-- Title -->
     <Text>
-      <Text>Anhänger der Ceres</Text>
-      <LineId>1600000329</LineId> <!-- <GUID>1600000329</GUID> -->
+      <Text>Römischer Anhänger</Text>
+      <LineId>1600000329</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Betet am Schrein um den Segen von Ceres.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Betet um den Segen einer römischen Gottheit.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000330</LineId>
     </Text>
 
-    <!-- Specialist AE-MinorCernunnosShrine-R -->
+    <!-- Specialist AE-AlbionShrines-R -->
     <!-- Title -->
     <Text>
-      <Text>Anhänger des Cernunnos</Text>
-      <LineId>1600000333</LineId> <!-- <GUID>1600000333</GUID> -->
+      <Text>Albionische Anhängerin</Text>
+      <LineId>1600000333</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Betet am Schrein um den Segen von Cernunnos.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Betet um den Segen einer albionischen Gottheit.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000334</LineId>
     </Text>
 
-    <!-- Specialist AE-MinorEponaShrine-R -->
-    <!-- Title -->
-    <Text>
-      <Text>Anhänger der Epona</Text>
-      <LineId>1600000337</LineId> <!-- <GUID>1600000337</GUID> -->
-    </Text>
-    <!-- Description -->
-    <Text>
-      <Text>Betet am Schrein um den Segen von Epona.&#xD;(Altdolphin-Shrine-Pack)</Text>
-      <LineId>1600000338</LineId>
-    </Text>
-
-    <!-- Specialist AE-MinorMarsShrine-R -->
-    <!-- Title -->
-    <Text>
-      <Text>Anhänger des Mars</Text>
-      <LineId>1600000341</LineId> <!-- <GUID>1600000341</GUID> -->
-    </Text>
-    <!-- Description -->
-    <Text>
-      <Text>Betet am Schrein um den Segen von Mars.&#xD;(Altdolphin-Shrine-Pack)</Text>
-      <LineId>1600000342</LineId>
-    </Text>
-
-    <!-- Specialist AE-MinorMercuryShrine-R -->
+    <!-- Specialist AE-MercurLugus-Sync-R -->
     <!-- Title -->
     <Text>
       <Text>Anhänger des Merkur-Lugus</Text>
-      <LineId>1600000345</LineId> <!-- <GUID>1600000345</GUID> -->
+      <LineId>1600000345</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Betet am Schrein um den Segen von Merkur-Lugus.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Betet am Schrein um den Segen von Merkur oder Lugus. Jenachdem welcher ihm Reichtum schenkt.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000346</LineId>
     </Text>
 
-    <!-- Specialist AE-MinorMinervaShrine-R -->
+    <!-- Specialist AE-CeresIsisShrine-Fest-R -->
     <!-- Title -->
     <Text>
-      <Text>Anhänger der Minerva</Text>
-      <LineId>1600000349</LineId> <!-- <GUID>1600000349</GUID> -->
+      <Text>Anhänger der Fruchtbarkeit</Text>
+      <LineId>1600000337</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Betet am Schrein um den Segen von Minerva.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Sucht nach dem Segen der Fruchtbarkeit.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000338</LineId>
+    </Text>
+
+    <!-- Specialist AE-MarsSobekShrine-Raid-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Anhängerin des Überflusses</Text>
+      <LineId>1600000341</LineId> 
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Wie man an mehr rankommt als man selbst braucht? Indem man ehrenhaft von Anderen nimmt!".&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000342</LineId>
+    </Text>
+
+    <!-- Specialist AE-MinervaThothShrine-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Anhänger der Weisheit</Text>
+      <LineId>1600000349</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Betet um unendliche Weisheit.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000350</LineId>
     </Text>
 
-    <!-- Specialist AE-MinorNeptuneShrine-R -->
+    <!-- Specialist AE-NepEpoShrine-Surfer-R -->
     <!-- Title -->
     <Text>
-      <Text>Anhänger des Neptun</Text>
-      <LineId>1600000353</LineId> <!-- <GUID>1600000353</GUID> -->
+      <Text>Anhängerin der Träume</Text>
+      <LineId>1600000353</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Betet am Schrein um den Segen von Neptun.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Hat die Fähigkeit erhalten zu Reiten. Nun will er die Wellen reiten!&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000354</LineId>
     </Text>
 
@@ -89,11 +89,11 @@
     <!-- Title -->
     <Text>
       <Text>Gesegneter Vigiles</Text>
-      <LineId>1600000388</LineId> <!-- <GUID>1600000388</GUID> -->
+      <LineId>1600000388</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Lässt sich vor jeden Brandeinsatz segnen.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Lässt sich vor jeden Brandeinsatz segnen.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000389</LineId>
     </Text>
 
@@ -101,11 +101,11 @@
     <!-- Title -->
     <Text>
       <Text>Gesegneter Custodes</Text>
-      <LineId>1600000392</LineId> <!-- <GUID>1600000392</GUID> -->
+      <LineId>1600000392</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Hält die Straßen sicher mit dem Segen der Götter.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Hält die Straßen sicher mit dem Segen der Götter.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000393</LineId>
     </Text>
 
@@ -113,95 +113,95 @@
     <!-- Title -->
     <Text>
       <Text>Unangehm duftene Schreinbesucherin</Text>
-      <LineId>1600000396</LineId> <!-- <GUID>1600000396</GUID> -->
+      <LineId>1600000396</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Hofft auf einen göttlichen Segen um ihren Geruch loszuwerden.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Hofft auf einen göttlichen Segen um ihren Geruch loszuwerden.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000397</LineId>
     </Text>
 
-    <!-- Specialist AE-GoodsCeresShrine-E -->
+    <!-- Specialist AE-Prod-CeresShrine-E -->
     <!-- Title -->
     <Text>
       <Text>Wanderarbeiter der Ceres</Text>
-      <LineId>1600000357</LineId> <!-- <GUID>1600000353</GUID> -->
+      <LineId>1600000357</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Auserwählt von Ceres um ihr bei ihrer Arbeit zu helfen.&#xD;Hinweis: Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten in Reichweite des Schreins.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Auserwählt von Ceres um ihr bei ihrer Arbeit zu helfen.&#xD;&#xD;(Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten in Reichweite des Schreins)&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000358</LineId>
     </Text>
 
-    <!-- Specialist AE-GoodsCernunnosShrine-E -->
+    <!-- Specialist AE-Prod-CernunnosShrine-E -->
     <!-- Title -->
     <Text>
       <Text>Wanderarbeiter des Cernunnos</Text>
-      <LineId>1600000361</LineId> <!-- <GUID>1600000361</GUID> -->
+      <LineId>1600000361</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Auserwählt von Cernunnos um ihm bei seiner Arbeit zu helfen.&#xD;Hinweis: Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten in Reichweite des Schreins.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Auserwählt von Cernunnos um ihm bei seiner Arbeit zu helfen.&#xD;&#xD;(Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten in Reichweite des Schreins)&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000362</LineId>
     </Text>
 
-    <!-- Specialist AE-GoodsEponaShrine-E -->
+    <!-- Specialist AE-Prod-EponaShrine-E -->
     <!-- Title -->
     <Text>
       <Text>Wanderarbeiter der Epona</Text>
-      <LineId>1600000365</LineId> <!-- <GUID>1600000365</GUID> -->
+      <LineId>1600000365</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Auserwählt von Epona um ihr bei ihrer Arbeit zu helfen.&#xD;Hinweis: Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten in Reichweite des Schreins.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Auserwählt von Epona um ihr bei ihrer Arbeit zu helfen.&#xD;&#xD;(Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten in Reichweite des Schreins)&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000366</LineId>
     </Text>
 
-    <!-- Specialist AE-GoodsMarsShrine-E -->
+    <!-- Specialist AE-Combi-MarsShrine-E -->
     <!-- Title -->
     <Text>
       <Text>Wanderarbeiter des Mars</Text>
-      <LineId>1600000369</LineId> <!-- <GUID>1600000369</GUID> -->
+      <LineId>1600000369</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Auserwählt von Mars um ihm bei seiner Arbeit zu helfen.&#xD;Hinweis: Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten in Reichweite des Schreins.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Auserwählt von Mars um ihm bei seiner Arbeit zu helfen.&#xD;&#xD;(Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten UND Ausbildungsgebäude in Reichweite des Schreins)&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000370</LineId>
     </Text>
 
-    <!-- Specialist AE-GoodsMercuryShrine-E -->
+    <!-- Specialist AE-Prod-MercuryShrine-E -->
     <!-- Title -->
     <Text>
       <Text>Wanderarbeiter des Merkur-Lugus</Text>
-      <LineId>1600000373</LineId> <!-- <GUID>1600000373</GUID> -->
+      <LineId>1600000373</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Auserwählt von Merkur-Lugus um ihm bei seiner Arbeit zu helfen.&#xD;Hinweis: Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten in Reichweite des Schreins.&#xD;Für Merkur-Lugus sind dies Gold und Silber.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Auserwählt von Merkur-Lugus um ihm bei seiner Arbeit zu helfen.&#xD;&#xD;(Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten in Reichweite des Schreins)&#xD;Für Merkur-Lugus sind dies Gold und Silber.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000374</LineId>
     </Text>
 
-    <!-- Specialist AE-GoodsMinervaShrine-E -->
+    <!-- Specialist AE-Prod-MinervaShrine-E -->
     <!-- Title -->
     <Text>
       <Text>Wanderarbeiter der Minerva</Text>
-      <LineId>1600000377</LineId> <!-- <GUID>1600000377</GUID> -->
+      <LineId>1600000377</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Auserwählt von Minerva um ihr bei ihrer Arbeit zu helfen.&#xD;Hinweis: Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten in Reichweite des Schreins.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Auserwählt von Minerva um ihr bei ihrer Arbeit zu helfen.&#xD;&#xD;(Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten in Reichweite des Schreins)&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000378</LineId>
     </Text>
 
-    <!-- Specialist AE-GoodsNeptuneShrine-E -->
+    <!-- Specialist AE-Prod-NeptuneShrine-E -->
     <!-- Title -->
     <Text>
       <Text>Wanderarbeiter des Neptun</Text>
-      <LineId>1600000381</LineId> <!-- <GUID>1600000381</GUID> -->
+      <LineId>1600000381</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Auserwählt von Neptun um ihm bei seiner Arbeit zu helfen.&#xD;Hinweis: Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten in Reichweite des Schreins.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Auserwählt von Neptun um ihm bei seiner Arbeit zu helfen.&#xD;&#xD;(Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten in Reichweite des Schreins)&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000382</LineId>
     </Text>
 
@@ -209,11 +209,11 @@
     <!-- Title -->
     <Text>
       <Text>Gesegnete Anhängerin der Ceres</Text>
-      <LineId>1600000439</LineId> <!-- <GUID>1600000439</GUID> -->
+      <LineId>1600000439</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Sie hat den Segen von Ceres gefunden und manifestiert diesen bei jedem Schrein von ihr auf dieser Insel.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Sie hat den Segen von Ceres gefunden und manifestiert diesen bei jedem Schrein von ihr auf dieser Insel.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000440</LineId>
     </Text>
     <!-- Boosted Hint -->
@@ -226,11 +226,11 @@
     <!-- Title -->
     <Text>
       <Text>Gesegneter Wanderdruide des Cernunnos</Text>
-      <LineId>1600000446</LineId> <!-- <GUID>1600000446</GUID> -->
+      <LineId>1600000446</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Er bringt den Segen von Cernunnos mit und manifestiert diesen bei jedem Schrein von ihm auf dieser Insel.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Er bringt den Segen von Cernunnos mit und manifestiert diesen bei jedem Schrein von ihm auf dieser Insel.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000447</LineId>
     </Text>
     <!-- Boosted Hint -->
@@ -243,11 +243,11 @@
     <!-- Title -->
     <Text>
       <Text>Gesegneter Wanderdruide der Epona</Text>
-      <LineId>1600000453</LineId> <!-- <GUID>1600000453</GUID> -->
+      <LineId>1600000453</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Er bringt den Segen von Epona mit und manifestiert diesen bei jedem Schrein von ihr auf dieser Insel.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Er bringt den Segen von Epona mit und manifestiert diesen bei jedem Schrein von ihr auf dieser Insel.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000454</LineId>
     </Text>
     <!-- Boosted Hint -->
@@ -260,11 +260,11 @@
     <!-- Title -->
     <Text>
       <Text>Gesegnete Anhängerin des Mars</Text>
-      <LineId>1600000460</LineId> <!-- <GUID>1600000460</GUID> -->
+      <LineId>1600000460</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Sie hat den Segen von Mars gefunden und manifestiert diesen bei jedem Schrein von ihm auf dieser Insel.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Sie hat den Segen von Mars gefunden und manifestiert diesen bei jedem Schrein von ihm auf dieser Insel.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000461</LineId>
     </Text>
     <!-- Boosted Hint -->
@@ -277,11 +277,11 @@
     <!-- Title -->
     <Text>
       <Text>Gesegnete Anhängerin des Merkur-Lugus</Text>
-      <LineId>1600000467</LineId> <!-- <GUID>1600000467</GUID> -->
+      <LineId>1600000467</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Sie hat den Segen von Merkur-Lugus gefunden und manifestiert diesen bei jedem Schrein von ihm auf dieser Insel.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Sie hat den Segen von Merkur-Lugus gefunden und manifestiert diesen bei jedem Schrein von ihm auf dieser Insel.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000468</LineId>
     </Text>
     <!-- Boosted Hint -->
@@ -294,11 +294,11 @@
     <!-- Title -->
     <Text>
       <Text>Gesegnete Anhängerin der Minerva</Text>
-      <LineId>1600000474</LineId> <!-- <GUID>1600000474</GUID> -->
+      <LineId>1600000474</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Sie hat den Segen von Minerva gefunden und manifestiert diesen bei jedem Schrein von ihr auf dieser Insel.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Sie hat den Segen von Minerva gefunden und manifestiert diesen bei jedem Schrein von ihr auf dieser Insel.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000475</LineId>
     </Text>
     <!-- Boosted Hint -->
@@ -311,17 +311,92 @@
     <!-- Title -->
     <Text>
       <Text>Gesegnete Anhängerin des Neptun</Text>
-      <LineId>1600000481</LineId> <!-- <GUID>1600000481</GUID> -->
+      <LineId>1600000481</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Sie hat den Segen von Neptun gefunden und manifestiert diesen bei jedem Schrein von ihm auf dieser Insel.&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Sie hat den Segen von Neptun gefunden und manifestiert diesen bei jedem Schrein von ihm auf dieser Insel.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000482</LineId>
     </Text>
     <!-- Boosted Hint -->
     <Text>
       <Text>Halte mindestens 5 Schreine von Neptun aktiv auf dieser Insel.</Text>
       <LineId>1600000483</LineId>
+    </Text>
+
+    <!-- Specialist AE-MajorIsisShrine-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Schreinwächter der Isis</Text>
+      <LineId>1600001321</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Bewahrer des alten Glaubens an Isis.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001322</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>Bereitet ein Fest vor im Sinne der Isis. (750 Talentum of Isis Goods in Storage)</Text>
+      <LineId>1600001323</LineId>
+    </Text>
+
+    <!-- Specialist AE-MajorSobekShrine-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Schreinwächter des Sobek</Text>
+      <LineId>1600001328</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Bewahrer des alten Glaubens an Sobek.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001329</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>Bereitet ein Fest vor im Sinne von Sobek. (750 Talentum of Sobek Goods in Storage)</Text>
+      <LineId>1600001330</LineId>
+    </Text>
+
+    <!-- Specialist AE-MajorThothShrine-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Schreinwächter des Thoth</Text>
+      <LineId>1600001335</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Bewahrer des alten Glaubens an Thoth.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001336</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>Bereitet ein Fest vor im Sinne von Thoth. (750 Talentum of Thoth Goods in Storage)</Text>
+      <LineId>1600001337</LineId>
+    </Text>
+
+    <!-- Specialist AE-EgyptShrine-Cat-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Zeichen von Anubis</Text>
+      <LineId>1600001342</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Anubis wacht nun über diese Schreine.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001343</LineId>
+    </Text>
+
+    <!-- Specialist AE-AllShrines-Cat-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Micia Nedjem, Nachfolgerin der Sphinx</Text>
+      <LineId>1600001346</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Repsektiere ihre Authorität."&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001347</LineId>
     </Text>
 
   </ModOp>

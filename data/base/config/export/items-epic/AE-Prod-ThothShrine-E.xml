@@ -1,27 +1,27 @@
 <ModOps>
-  <!-- Item Definition GUID:1600000377 - 1600000380 | LineID:1600000377 - 1600000378  -->
+  <!-- Item Definition GUID:1600001364 - 1600001367 | LineID:1600001364 - 1600001365  -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
         <Template>Item</Template>
         <Values>
           <Standard>
-            <GUID>1600000377</GUID>
-            <Name>Specialist AE-GoodsMinervaShrine-E</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/Shrine_Goods_R_Minerva.png</IconFilename>
-            <InfoDescription>1600000378</InfoDescription>
+            <GUID>1600001364</GUID>
+            <Name>Specialist AE-Prod-ThothShrine-E</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Prod-ThothShrine-E.png</IconFilename>
+            <InfoDescription>1600001365</InfoDescription>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
             <SourceCategory>Item</SourceCategory>
             <Buffs>
               <Item>
-                <GUID>1600000378</GUID>
+                <GUID>1600001365</GUID>
               </Item>
             </Buffs>
             <Targets> <!-- Targets of Buff -->
               <Item>
-                <GUID>82499</GUID>
+                <GUID>153776</GUID>
               </Item>
             </Targets>
             <HideInGovernorsBar>1</HideInGovernorsBar>
@@ -29,14 +29,14 @@
           <Item>
             <Niche>Religion</Niche>
             <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
-            <BarkPool>83295</BarkPool> <!-- <GUID>83295</GUID> -->
+            <BarkPool>0</BarkPool> 
             <Rarity>Epic</Rarity>
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
           </Locked>
           <Text>
-            <OasisId>1600000377</OasisId>
+            <OasisId>1600001364</OasisId>
           </Text>
         </Values>
       </Asset>
@@ -51,15 +51,15 @@
         <Template>BuildingBuff</Template>
         <Values>
           <Standard>
-            <GUID>1600000378</GUID>
-            <Name>Specialist AE-GoodsMinervaShrine-E BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/Shrine_Goods_R_Minerva.png</IconFilename>
+            <GUID>1600001365</GUID>
+            <Name>Specialist AE-Prod-ThothShrine-E BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Prod-ThothShrine-E.png</IconFilename>
           </Standard>
           <Text>
-            <OasisId>1600000377</OasisId>
+            <OasisId>1600001364</OasisId>
           </Text>
           <BuildingUpgrade>
-            <AdditionalFunctionalEffect>1600000379</AdditionalFunctionalEffect>
+            <AdditionalFunctionalEffect>1600001366</AdditionalFunctionalEffect>
           </BuildingUpgrade>
           <Buff>
             <SourceCategory>Item</SourceCategory>
@@ -83,28 +83,29 @@
         <Template>Effect</Template>
         <Values>
           <Standard>
-            <GUID>1600000379</GUID>
-            <Name>Specialist AE-GoodsMinervaShrine-E FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/Shrine_Goods_R_Minerva.png</IconFilename>
+            <GUID>1600001366</GUID>
+            <Name>Specialist AE-Prod-ThothShrine-E FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Prod-ThothShrine-E.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>StreetDistance</EffectScope>
             <SourceCategory>Adjacency</SourceCategory>
             <Buffs>
               <Item>
-                <GUID>1600000380</GUID>
+                <GUID>1600001367</GUID>
               </Item>
             </Buffs>
             <Targets>
               <Item>
-                <GUID>30948</GUID>
+                <GUID>153804</GUID>
               </Item>
             </Targets>
             <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
             <HideInGovernorsBar>1</HideInGovernorsBar>
+            <EffectIconCategory>DoublePositive</EffectIconCategory>
           </Effect>
           <Text>
-            <OasisId>1600000377</OasisId>
+            <OasisId>1600001364</OasisId>
           </Text>
         </Values>
       </Asset>
@@ -115,12 +116,12 @@
         <Template>BuildingBuff</Template>
         <Values>
           <Standard>
-            <GUID>1600000380</GUID>
-            <Name>Specialist AE-GoodsMinervaShrine-E FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/Shrine_Goods_R_Minerva.png</IconFilename>
+            <GUID>1600001367</GUID>
+            <Name>Specialist AE-Prod-ThothShrine-E FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Prod-ThothShrine-E.png</IconFilename>
           </Standard>
           <Text>
-            <OasisId>1600000377</OasisId>
+            <OasisId>1600001364</OasisId>
           </Text>
           <Buff>
             <SourceCategory>Adjacency</SourceCategory>
@@ -128,7 +129,7 @@
           <FactoryUpgrade>
             <ProductivityUpgrade>
               <Value><ModValue Insert="$ShrineDeity_Epic_Productivity_Amount"/></Value>
-              <Percental>1</Percental>
+              <Percental>0</Percental>
             </ProductivityUpgrade>
           </FactoryUpgrade>
           <MaintenanceUpgrade>

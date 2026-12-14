@@ -1,27 +1,27 @@
 <ModOps>
-  <!-- Item Definition GUID:1600000361 - 1600000364 | LineID:1600000361 - 1600000362  -->
+  <!-- Item Definition GUID:1600000357 - 1600000360 | LineID:1600000357 - 1600000358  -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
         <Template>Item</Template>
         <Values>
           <Standard>
-            <GUID>1600000361</GUID>
-            <Name>Specialist AE-GoodsCernunnosShrine-E</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/Shrine_Goods_C_Cernunnos.png</IconFilename>
-            <InfoDescription>1600000362</InfoDescription>
+            <GUID>1600000357</GUID>
+            <Name>Specialist AE-Prod-CeresShrine-E</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Prod-CeresShrine-E.png</IconFilename>
+            <InfoDescription>1600000358</InfoDescription>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
             <SourceCategory>Item</SourceCategory>
             <Buffs>
               <Item>
-                <GUID>1600000362</GUID>
+                <GUID>1600000358</GUID>
               </Item>
             </Buffs>
             <Targets> <!-- Targets of Buff -->
               <Item>
-                <GUID>82498</GUID>
+                <GUID>82494</GUID>
               </Item>
             </Targets>
             <HideInGovernorsBar>1</HideInGovernorsBar>
@@ -29,14 +29,14 @@
           <Item>
             <Niche>Religion</Niche>
             <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
-            <BarkPool>83295</BarkPool> <!-- <GUID>83295</GUID> -->
+            <BarkPool>83295</BarkPool> 
             <Rarity>Epic</Rarity>
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
           </Locked>
           <Text>
-            <OasisId>1600000361</OasisId>
+            <OasisId>1600000357</OasisId>
           </Text>
         </Values>
       </Asset>
@@ -51,15 +51,15 @@
         <Template>BuildingBuff</Template>
         <Values>
           <Standard>
-            <GUID>1600000362</GUID>
-            <Name>Specialist AE-GoodsCernunnosShrine-E BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/Shrine_Goods_C_Cernunnos.png</IconFilename>
+            <GUID>1600000358</GUID>
+            <Name>Specialist AE-Prod-CeresShrine-E BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Prod-CeresShrine-E.png</IconFilename>
           </Standard>
           <Text>
-            <OasisId>1600000361</OasisId>
+            <OasisId>1600000357</OasisId>
           </Text>
           <BuildingUpgrade>
-            <AdditionalFunctionalEffect>1600000363</AdditionalFunctionalEffect>
+            <AdditionalFunctionalEffect>1600000359</AdditionalFunctionalEffect>
           </BuildingUpgrade>
           <Buff>
             <SourceCategory>Item</SourceCategory>
@@ -83,28 +83,29 @@
         <Template>Effect</Template>
         <Values>
           <Standard>
-            <GUID>1600000363</GUID>
-            <Name>Specialist AE-GoodsCernunnosShrine-E FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/Shrine_Goods_C_Cernunnos.png</IconFilename>
+            <GUID>1600000359</GUID>
+            <Name>Specialist AE-Prod-CeresShrine-E FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Prod-CeresShrine-E.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>StreetDistance</EffectScope>
             <SourceCategory>Adjacency</SourceCategory>
             <Buffs>
               <Item>
-                <GUID>1600000364</GUID>
+                <GUID>1600000360</GUID>
               </Item>
             </Buffs>
             <Targets>
               <Item>
-                <GUID>50243</GUID>
+                <GUID>43602</GUID>
               </Item>
             </Targets>
             <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
             <HideInGovernorsBar>1</HideInGovernorsBar>
+            <EffectIconCategory>DoublePositive</EffectIconCategory>
           </Effect>
           <Text>
-            <OasisId>1600000361</OasisId>
+            <OasisId>1600000357</OasisId>
           </Text>
         </Values>
       </Asset>
@@ -115,12 +116,12 @@
         <Template>BuildingBuff</Template>
         <Values>
           <Standard>
-            <GUID>1600000364</GUID>
-            <Name>Specialist AE-GoodsCernunnosShrine-E FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/Shrine_Goods_C_Cernunnos.png</IconFilename>
+            <GUID>1600000360</GUID>
+            <Name>Specialist AE-Prod-CeresShrine-E FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Prod-CeresShrine-E.png</IconFilename>
           </Standard>
           <Text>
-            <OasisId>1600000361</OasisId>
+            <OasisId>1600000357</OasisId>
           </Text>
           <Buff>
             <SourceCategory>Adjacency</SourceCategory>
@@ -128,7 +129,7 @@
           <FactoryUpgrade>
             <ProductivityUpgrade>
               <Value><ModValue Insert="$ShrineDeity_Epic_Productivity_Amount"/></Value>
-              <Percental>1</Percental>
+              <Percental>0</Percental>
             </ProductivityUpgrade>
           </FactoryUpgrade>
           <MaintenanceUpgrade>

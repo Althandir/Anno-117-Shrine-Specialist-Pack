@@ -1,15 +1,8 @@
-
 <!-- 
 # By Althandir / Altdolphin
 # NOTE: 
 # GUIDs might be all over the place (not outside of my Range but inside this mod) due to my experiments all the time
 # or my stupid brain getting new Ideas all the time and never finishing something >~<
- 
-### GUIDRANGE: 
-#   1600000329 - 1600000384
-#   1600000388 - 1600000399
-#   1600000439 - 1600000487
-###
 -->
 <ModOps>
 <!-- Load Each Specialists from corresponding file -->
@@ -18,21 +11,25 @@
 <Include File="items-common/AE-HappinessAllShrines-C.xml" />
 <Include File="items-common/AE-HealthAllShrines-C.xml" />
 
-<Include File="items-rare/AE-MinorCeresShrine-R.xml" />
-<Include File="items-rare/AE-MinorCernunnosShrine-R.xml" />
-<Include File="items-rare/AE-MinorEponaShrine-R.xml" />
-<Include File="items-rare/AE-MinorMarsShrine-R.xml" />
-<Include File="items-rare/AE-MinorMercuryShrine-R.xml" />
-<Include File="items-rare/AE-MinorMinervaShrine-R.xml" />
-<Include File="items-rare/AE-MinorNeptuneShrine-R.xml" />
+<Include File="items-rare/AE-RomanShrines-R.xml" />
+<Include File="items-rare/AE-AlbionShrines-R.xml" />
+<Include File="items-rare/AE-CeresIsisShrine-Fest-R.xml" />
+<Include File="items-rare/AE-MarsSobekShrine-Raid-R.xml" />
+<Include File="items-rare/AE-MercurLugus-Sync-R.xml" />
+<Include File="items-rare/AE-MinervaThothShrine-R.xml" />
+<Include File="items-rare/AE-NepEpoShrine-Surfer-R.xml" />
 
-<Include File="items-epic/AE-GoodsCeresShrine-E.xml" />
-<Include File="items-epic/AE-GoodsCernunnosShrine-E.xml" />
-<Include File="items-epic/AE-GoodsEponaShrine-E.xml" />
-<Include File="items-epic/AE-GoodsMarsShrine-E.xml" />
-<Include File="items-epic/AE-GoodsMercuryShrine-E.xml" />
-<Include File="items-epic/AE-GoodsMinervaShrine-E.xml" />
-<Include File="items-epic/AE-GoodsNeptuneShrine-E.xml" />
+<Include File="items-epic/AE-Prod-CeresShrine-E.xml" />
+<Include File="items-epic/AE-Prod-CernunnosShrine-E.xml" />
+<Include File="items-epic/AE-Prod-EponaShrine-E.xml" />
+<Include File="items-epic/AE-Combi-MarsShrine-E.xml" />
+<Include File="items-epic/AE-Prod-MercuryShrine-E.xml" />
+<Include File="items-epic/AE-Prod-MinervaShrine-E.xml" />
+<Include File="items-epic/AE-Prod-NeptuneShrine-E.xml" />
+
+<Include File="items-epic/AE-Prod-IsisShrine-E.xml" />
+<Include File="items-epic/AE-Prod-SobekShrine-E.xml" />
+<Include File="items-epic/AE-Prod-ThothShrine-E.xml" />
 
 <Include File="items-legendary/AE-MajorCeresShrine-L.xml" />
 <Include File="items-legendary/AE-MajorCernunnosShrine-L.xml" />
@@ -41,6 +38,10 @@
 <Include File="items-legendary/AE-MajorMercuryShrine-L.xml" />
 <Include File="items-legendary/AE-MajorMinervaShrine-L.xml" />
 <Include File="items-legendary/AE-MajorNeptuneShrine-L.xml" />
+
+<Include File="items-legendary/AE-MajorIsisShrine-L.xml" />
+<Include File="items-legendary/AE-MajorSobekShrine-L.xml" />
+<Include File="items-legendary/AE-MajorThothShrine-L.xml" />
 
 <!-- Add to Asset & Rewardpools -->
 

@@ -1,0 +1,150 @@
+<ModOps>
+  <!-- Item Definition GUID:1600001356 - 1600001359 | LineID:1600001356 - 1600001357  -->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="106410">
+      <Asset>
+        <Template>Item</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001356</GUID>
+            <Name>Specialist AE-Prod-IsisShrine-E</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Prod-IsisShrine-E.png</IconFilename>
+            <InfoDescription>1600001357</InfoDescription>
+          </Standard>
+          <Effect>
+            <EffectScope>Radius</EffectScope>
+            <SourceCategory>Item</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600001357</GUID>
+              </Item>
+            </Buffs>
+            <Targets> <!-- Targets of Buff -->
+              <Item>
+                <GUID>153591</GUID>
+              </Item>
+            </Targets>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Item>
+            <Niche>Religion</Niche>
+            <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
+            <BarkPool>0</BarkPool> 
+            <Rarity>Epic</Rarity>
+          </Item>
+          <Locked>
+            <DefaultLockedState>0</DefaultLockedState>
+          </Locked>
+          <Text>
+            <OasisId>1600001356</OasisId>
+          </Text>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+  <!-- Buff Definitions-->
+  <Group>
+    <!-- Buff Definition -->
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001357</GUID>
+            <Name>Specialist AE-Prod-IsisShrine-E BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Prod-IsisShrine-E.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600001356</OasisId>
+          </Text>
+          <BuildingUpgrade>
+            <AdditionalFunctionalEffect>1600001358</AdditionalFunctionalEffect>
+          </BuildingUpgrade>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <MaintenanceUpgrade>
+            <MaintenanceFactorUpgrade>
+              <Value><ModValue Insert="$ShrineDeity_Epic_MaintenanceBuff"/></Value>
+              <Percental>1</Percental>
+            </MaintenanceFactorUpgrade>
+            <WorkforceMaintenanceFactorUpgrade>
+              <Value><ModValue Insert="$ShrineDeity_Epic_WFMaintenanceBuff"/></Value>
+              <Percental>1</Percental>
+            </WorkforceMaintenanceFactorUpgrade>
+          </MaintenanceUpgrade>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="135498">
+      <Asset>
+        <Template>Effect</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001358</GUID>
+            <Name>Specialist AE-Prod-IsisShrine-E FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Prod-IsisShrine-E.png</IconFilename>
+          </Standard>
+          <Effect>
+            <EffectScope>StreetDistance</EffectScope>
+            <SourceCategory>Adjacency</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600001359</GUID>
+              </Item>
+            </Buffs>
+            <Targets>
+              <Item>
+                <GUID>153579</GUID>
+              </Item>
+            </Targets>
+            <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+            <EffectIconCategory>DoublePositive</EffectIconCategory>
+          </Effect>
+          <Text>
+            <OasisId>1600001356</OasisId>
+          </Text>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001359</GUID>
+            <Name>Specialist AE-Prod-IsisShrine-E FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Prod-IsisShrine-E.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600001356</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Adjacency</SourceCategory>
+          </Buff>
+          <FactoryUpgrade>
+            <ProductivityUpgrade>
+              <Value><ModValue Insert="$ShrineDeity_Epic_Productivity_Amount"/></Value>
+              <Percental>0</Percental>
+            </ProductivityUpgrade>
+          </FactoryUpgrade>
+          <MaintenanceUpgrade>
+            <MaintenanceFactorUpgrade>
+              <Value><ModValue Insert="$ShrineDeity_Epic_MaintenanceBuff"/></Value>
+              <Percental>1</Percental>
+            </MaintenanceFactorUpgrade>
+            <WorkforceMaintenanceFactorUpgrade>
+              <Value><ModValue Insert="$ShrineDeity_Epic_WFMaintenanceBuff"/></Value>
+              <Percental>1</Percental>
+            </WorkforceMaintenanceFactorUpgrade>
+          </MaintenanceUpgrade>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+</ModOps>
