@@ -218,7 +218,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Prepares a festival in the name of Ceres. (750 Talentum of Ceres Goods in Storage)</Text>
+      <Text>Wanders between the Craftsman of Ceres. (15x Production related to Ceres on Island)</Text>
       <LineId>1600000441</LineId>
     </Text>
 
@@ -235,7 +235,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Prepares a festival in the name of Cernunnos. (750 Talentum of Cernunnos Goods in Storage)</Text>
+      <Text>Wanders between the Craftsman of Cernunnos. (15x Production related to Cernunnos on Island)</Text>
       <LineId>1600000448</LineId>
     </Text>
 
@@ -252,7 +252,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Prepares a festival in the name of Epona. (750 Talentum of Epona Goods in Storage)</Text>
+      <Text>Wanders between the Craftsman of Epona. (15x Production related to Epona on Island)</Text>
       <LineId>1600000455</LineId>
     </Text>
 
@@ -269,7 +269,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Prepares a festival in the name of Mars. (750 Talentum of Mars Goods in Storage)</Text>
+      <Text>Wanders between the Craftsman of Mars. (15x Production related to Mars on Island)</Text>
       <LineId>1600000462</LineId>
     </Text>
 
@@ -286,7 +286,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Prepares a festival in the name of Mercury-Lugus. (750 Talentum of Mercury Goods in Storage. These are Gold and Silver.)</Text>
+      <Text>Wanders between the Craftsman of Mercury-Lugus. (15x Production related to Mercury-Lugus on Island | These are Gold and Silver Chain)</Text>
       <LineId>1600000469</LineId>
     </Text>
 
@@ -303,7 +303,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Prepares a festival in the name of Minerva. (750 Talentum of Minerva Goods in Storage)</Text>
+      <Text>Wanders between the Craftsman of Minerva. (15x Production related to Minerva on Island)</Text>
       <LineId>1600000476</LineId>
     </Text>
 
@@ -320,7 +320,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Prepares a festival in the name of Neptune. (750 Talentum of Neptune Goods in Storage)</Text>
+      <Text>Wanders between the Craftsman of Neptune. (15x Production related to Neptune on Island)</Text>
       <LineId>1600000483</LineId>
     </Text>
     
@@ -337,7 +337,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Prepares a festival in the name of Isis. (750 Talentum of Isis Goods in Storage)</Text>
+      <Text>Wanders between the Craftsman of Isis. (15x Production related to Isis on Island)</Text>
       <LineId>1600001323</LineId>
     </Text>
 
@@ -354,7 +354,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Prepares a festival in the name of Sobek. (750 Talentum of Sobek Goods in Storage)</Text>
+      <Text>Wanders between the Craftsman of Sobek. (15x Production related to Sobek on Island)</Text>
       <LineId>1600001330</LineId>
     </Text>
 
@@ -371,7 +371,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Prepares a festival in the name of Thoth. (750 Talentum of Thoth Goods in Storage)</Text>
+      <Text>Wanders between the Craftsman of Thoth. (15x Production related to Thoth on Island)</Text>
       <LineId>1600001337</LineId>
     </Text>
 
@@ -407,7 +407,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Anubis is now watching these Shrines.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Blesses Isis' workers &#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600001357</LineId>
     </Text>
 
@@ -419,7 +419,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Respect her authority."&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Blesses Sobek's workers &#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600001361</LineId>
     </Text>
 
@@ -431,7 +431,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Respect her authority."&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Blesses Thoth's workers &#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600001365</LineId>
     </Text>
 
