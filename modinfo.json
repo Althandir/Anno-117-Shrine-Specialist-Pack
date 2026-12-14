@@ -86,11 +86,6 @@
     {
       "default": "1"
     },
-    "ShrineDeity_Rare_BuffValue":
-    { 
-      "label": "Base Attribute from Rare Shrine Specialists | Doubled for single Attribute",
-      "default": "0.5"
-    },
     "ShrineDeity_Legendary_BuffValue_NonBoosted":
     {
       "label": "Base Attribute from Legendary Shrine Specialists | Doubled for single Attribute",

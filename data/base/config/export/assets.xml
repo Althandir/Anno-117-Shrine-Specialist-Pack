@@ -18,13 +18,13 @@
 <Include File="items-common/AE-HappinessAllShrines-C.xml" />
 <Include File="items-common/AE-HealthAllShrines-C.xml" />
 
-<Include File="items-rare/AE-MinorCeresShrine-R.xml" />
-<Include File="items-rare/AE-MinorCernunnosShrine-R.xml" />
-<Include File="items-rare/AE-MinorEponaShrine-R.xml" />
-<Include File="items-rare/AE-MinorMarsShrine-R.xml" />
-<Include File="items-rare/AE-MinorMercuryShrine-R.xml" />
-<Include File="items-rare/AE-MinorMinervaShrine-R.xml" />
-<Include File="items-rare/AE-MinorNeptuneShrine-R.xml" />
+<Include File="items-rare/AE-RomanShrines-R.xml" />
+<Include File="items-rare/AE-AlbionShrines-R.xml" />
+<Include File="items-rare/AE-CeresIsisShrine-Fest-R.xml" />
+<Include File="items-rare/AE-MarsSobekShrine-Raid-R.xml" />
+<Include File="items-rare/AE-MercurLugus-Sync-R.xml" />
+<Include File="items-rare/AE-MinervaThothShrine-R.xml" />
+<Include File="items-rare/AE-NepEpoShrine-Surfer-R.xml" />
 
 <Include File="items-epic/AE-GoodsCeresShrine-E.xml" />
 <Include File="items-epic/AE-GoodsCernunnosShrine-E.xml" />

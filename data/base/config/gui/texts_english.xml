@@ -1,55 +1,31 @@
 <ModOps>
   <ModOp Add="/TextExport/Texts">
 
-    <!-- Specialist AE-MinorCeresShrine-R -->
+    <!-- Specialist AE-RomanShrines-R -->
     <!-- Title -->
     <Text>
-      <Text>Follower of Ceres</Text>
+      <Text>Follower of the Roman Gods</Text>
       <LineId>1600000329</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Prays at the shrine to find the blessing of Ceres.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Prays for the blessing of the roman deities.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000330</LineId>
     </Text>
 
-    <!-- Specialist AE-MinorCernunnosShrine-R -->
+    <!-- Specialist AE-AlbionShrines-R -->
     <!-- Title -->
     <Text>
-      <Text>Follower of Cernunnos</Text>
+      <Text>Follower of the Albionic Gods</Text>
       <LineId>1600000333</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Prays at the shrine to find the blessing of Cernunnos.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Prays for the blessing of the albionic deities.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000334</LineId>
     </Text>
 
-    <!-- Specialist AE-MinorEponaShrine-R -->
-    <!-- Title -->
-    <Text>
-      <Text>Follower of Epona</Text>
-      <LineId>1600000337</LineId> 
-    </Text>
-    <!-- Description -->
-    <Text>
-      <Text>Prays at the shrine to find the blessing of Epona.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
-      <LineId>1600000338</LineId>
-    </Text>
-
-    <!-- Specialist AE-MinorMarsShrine-R -->
-    <!-- Title -->
-    <Text>
-      <Text>Follower of Mars</Text>
-      <LineId>1600000341</LineId> 
-    </Text>
-    <!-- Description -->
-    <Text>
-      <Text>Prays at the shrine to find the blessing of Mars.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
-      <LineId>1600000342</LineId>
-    </Text>
-
-    <!-- Specialist AE-MinorMercuryShrine-R -->
+    <!-- Specialist AE-MercurLugus-Sync-R -->
     <!-- Title -->
     <Text>
       <Text>Follower of Mercury-Lugus</Text>
@@ -57,31 +33,55 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Prays at the shrine to find the blessing of Mercury-Lugus.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Prays at the shrine to find the blessing of Mercury or Lugus. Whom ever grant's him denari.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000346</LineId>
     </Text>
 
-    <!-- Specialist AE-MinorMinervaShrine-R -->
+    <!-- Specialist AE-CeresIsisShrine-Fest-R -->
     <!-- Title -->
     <Text>
-      <Text>Follower of Minerva</Text>
+      <Text>Follower of Fertility</Text>
+      <LineId>1600000337</LineId> 
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Seeks the blessing of Fertility.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000338</LineId>
+    </Text>
+
+    <!-- Specialist AE-MarsSobekShrine-Raid-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Follower of Abundance</Text>
+      <LineId>1600000341</LineId> 
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"How to get more then we need? By taking others abundance by honor!".&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000342</LineId>
+    </Text>
+
+    <!-- Specialist AE-MinervaThothShrine-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Follower of Wisdom</Text>
       <LineId>1600000349</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Prays at the shrine to find the blessing of Minerva.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Prays for eternal wisdom.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000350</LineId>
     </Text>
 
-    <!-- Specialist AE-MinorNeptuneShrine-R -->
+    <!-- Specialist AE-NepEpoShrine-Surfer-R -->
     <!-- Title -->
     <Text>
-      <Text>Follower of Neptune</Text>
+      <Text>Follower of Dreams</Text>
       <LineId>1600000353</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Prays at the shrine to find the blessing of Neptune.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Gained the ability to ride the horses. Now he wants to ride the waves! &#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000354</LineId>
     </Text>
 

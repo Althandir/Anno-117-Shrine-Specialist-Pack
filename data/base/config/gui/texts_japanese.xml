@@ -1,7 +1,7 @@
 <ModOps>
   <ModOp Add="/TextExport/Texts">
 
-    <!-- Specialist AE-MinorCeresShrine-R -->
+    <!-- Specialist AE-RomanShrines-R -->
     <!-- Title -->
     <Text>
       <Text>Follower of Ceres</Text>
@@ -13,7 +13,7 @@
       <LineId>1600000330</LineId>
     </Text>
 
-    <!-- Specialist AE-MinorCernunnosShrine-R -->
+    <!-- Specialist AE-AlbionShrines-R -->
     <!-- Title -->
     <Text>
       <Text>Follower of Cernunnos</Text>
@@ -25,7 +25,7 @@
       <LineId>1600000334</LineId>
     </Text>
 
-    <!-- Specialist AE-MinorEponaShrine-R -->
+    <!-- Specialist AE-CeresIsisShrine-Fest-R -->
     <!-- Title -->
     <Text>
       <Text>Follower of Epona</Text>
@@ -37,7 +37,7 @@
       <LineId>1600000338</LineId>
     </Text>
 
-    <!-- Specialist AE-MinorMarsShrine-R -->
+    <!-- Specialist AE-MarsSobekShrine-Raid-R -->
     <!-- Title -->
     <Text>
       <Text>Follower of Mars</Text>
@@ -49,7 +49,7 @@
       <LineId>1600000342</LineId>
     </Text>
 
-    <!-- Specialist AE-MinorMercuryShrine-R -->
+    <!-- Specialist AE-MercurLugus-Sync-R -->
     <!-- Title -->
     <Text>
       <Text>Follower of Mercury-Lugus</Text>
@@ -61,7 +61,7 @@
       <LineId>1600000346</LineId>
     </Text>
 
-    <!-- Specialist AE-MinorMinervaShrine-R -->
+    <!-- Specialist AE-MinervaThothShrine-R -->
     <!-- Title -->
     <Text>
       <Text>Follower of Minerva</Text>
@@ -73,7 +73,7 @@
       <LineId>1600000350</LineId>
     </Text>
 
-    <!-- Specialist AE-MinorNeptuneShrine-R -->
+    <!-- Specialist AE-NepEpoShrine-Surfer-R -->
     <!-- Title -->
     <Text>
       <Text>Follower of Neptune</Text>
