@@ -4,49 +4,25 @@
     <!-- Specialist AE-RomanShrines-R -->
     <!-- Title -->
     <Text>
-      <Text>Anhänger der Ceres</Text>
+      <Text>Römischer Anhänger</Text>
       <LineId>1600000329</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Betet am Schrein um den Segen von Ceres.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Betet um den Segen einer römischen Gottheit.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000330</LineId>
     </Text>
 
     <!-- Specialist AE-AlbionShrines-R -->
     <!-- Title -->
     <Text>
-      <Text>Anhänger des Cernunnos</Text>
+      <Text>Albionische Anhängerin</Text>
       <LineId>1600000333</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Betet am Schrein um den Segen von Cernunnos.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Betet um den Segen einer albionischen Gottheit.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000334</LineId>
-    </Text>
-
-    <!-- Specialist AE-CeresIsisShrine-Fest-R -->
-    <!-- Title -->
-    <Text>
-      <Text>Anhänger der Epona</Text>
-      <LineId>1600000337</LineId> 
-    </Text>
-    <!-- Description -->
-    <Text>
-      <Text>Betet am Schrein um den Segen von Epona.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
-      <LineId>1600000338</LineId>
-    </Text>
-
-    <!-- Specialist AE-MarsSobekShrine-Raid-R -->
-    <!-- Title -->
-    <Text>
-      <Text>Anhänger des Mars</Text>
-      <LineId>1600000341</LineId> 
-    </Text>
-    <!-- Description -->
-    <Text>
-      <Text>Betet am Schrein um den Segen von Mars.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
-      <LineId>1600000342</LineId>
     </Text>
 
     <!-- Specialist AE-MercurLugus-Sync-R -->
@@ -57,31 +33,55 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Betet am Schrein um den Segen von Merkur-Lugus.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Betet am Schrein um den Segen von Merkur oder Lugus. Jenachdem welcher ihm Reichtum schenkt.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000346</LineId>
+    </Text>
+
+    <!-- Specialist AE-CeresIsisShrine-Fest-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Anhänger der Fruchtbarkeit</Text>
+      <LineId>1600000337</LineId> 
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Sucht nach dem Segen der Fruchtbarkeit.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000338</LineId>
+    </Text>
+
+    <!-- Specialist AE-MarsSobekShrine-Raid-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Anhänger des Überflusses</Text>
+      <LineId>1600000341</LineId> 
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Wie man an mehr rankommt als man selbst braucht? Indem man ehrenhaft von Anderen nimmt!".&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000342</LineId>
     </Text>
 
     <!-- Specialist AE-MinervaThothShrine-R -->
     <!-- Title -->
     <Text>
-      <Text>Anhänger der Minerva</Text>
+      <Text>Anhänger der Weisheit</Text>
       <LineId>1600000349</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Betet am Schrein um den Segen von Minerva.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Betet um unendliche Weisheit.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000350</LineId>
     </Text>
 
     <!-- Specialist AE-NepEpoShrine-Surfer-R -->
     <!-- Title -->
     <Text>
-      <Text>Anhänger des Neptun</Text>
+      <Text>Anhänger der Träume</Text>
       <LineId>1600000353</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Betet am Schrein um den Segen von Neptun.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Hat die Fähigkeit erhalten zu Reiten. Nun will er die Wellen reiten!&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000354</LineId>
     </Text>
 
