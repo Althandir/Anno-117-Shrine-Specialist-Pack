@@ -324,6 +324,81 @@
       <LineId>1600000483</LineId>
     </Text>
 
+    <!-- Specialist AE-MajorIsisShrine-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Schreinwächter der Isis</Text>
+      <LineId>1600001321</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Bewahrer des alten Glaubens an Isis.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001322</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>Bereitet ein Fest vor im Sinne der Isis. (750 Talentum of Isis Goods in Storage)</Text>
+      <LineId>1600001323</LineId>
+    </Text>
+
+    <!-- Specialist AE-MajorSobekShrine-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Schreinwächter des Sobek</Text>
+      <LineId>1600001328</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Bewahrer des alten Glaubens an Sobek.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001329</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>Bereitet ein Fest vor im Sinne von Sobek. (750 Talentum of Sobek Goods in Storage)</Text>
+      <LineId>1600001330</LineId>
+    </Text>
+
+    <!-- Specialist AE-MajorThothShrine-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Schreinwächter des Thoth</Text>
+      <LineId>1600001335</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Bewahrer des alten Glaubens an Thoth.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001336</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>Bereitet ein Fest vor im Sinne von Thoth. (750 Talentum of Thoth Goods in Storage)</Text>
+      <LineId>1600001337</LineId>
+    </Text>
+
+    <!-- Specialist AE-EgyptShrine-Cat-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Zeichen von Anubis</Text>
+      <LineId>1600001342</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Anubis wacht nun über diese Schreine.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001343</LineId>
+    </Text>
+
+    <!-- Specialist AE-AllShrines-Cat-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Micia Nedjem, Nachfolgerin der Sphinx</Text>
+      <LineId>1600001346</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Repsektiere ihre Authorität."&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001347</LineId>
+    </Text>
+
   </ModOp>
 </ModOps>
 

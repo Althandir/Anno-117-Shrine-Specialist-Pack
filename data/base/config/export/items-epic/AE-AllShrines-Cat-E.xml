@@ -7,8 +7,8 @@
         <Values>
           <Standard>
             <GUID>1600001346</GUID>
-            <Name>Specialist AE-Sphinx-E</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Sphinx-E.png</IconFilename>
+            <Name>Specialist AE-AllShrines-Cat-E</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-AllShrines-Cat-E.png</IconFilename>
             <InfoDescription>1600001347</InfoDescription>
           </Standard>
           <Effect>
@@ -21,7 +21,7 @@
             </Buffs>
             <Targets> <!-- Targets of Buff -->
               <Item>
-                <GUID>153592</GUID>
+                <GUID>108697</GUID>
               </Item>
             </Targets>
             <HideInGovernorsBar>1</HideInGovernorsBar>
@@ -53,8 +53,8 @@
         <Values>
           <Standard>
             <GUID>1600001347</GUID>
-            <Name>Specialist AE-Sphinx-E BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Sphinx-E.png</IconFilename>
+            <Name>Specialist AE-AllShrines-Cat-E BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-AllShrines-Cat-E.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600001346</OasisId>
@@ -75,8 +75,8 @@
         <Values>
           <Standard>
             <GUID>1600001348</GUID>
-            <Name>Specialist AE-Sphinx-E FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Sphinx-E.png</IconFilename>
+            <Name>Specialist AE-AllShrines-Cat-E FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-AllShrines-Cat-E.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>StreetDistance</EffectScope>
@@ -107,8 +107,8 @@
         <Values>
           <Standard>
             <GUID>1600001349</GUID>
-            <Name>Specialist AE-Sphinx-E FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Sphinx-E.png</IconFilename>
+            <Name>Specialist AE-AllShrines-Cat-E FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-AllShrines-Cat-E.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600001346</OasisId>
@@ -132,4 +132,5 @@
   </Group>
 
 </ModOps>
+
 

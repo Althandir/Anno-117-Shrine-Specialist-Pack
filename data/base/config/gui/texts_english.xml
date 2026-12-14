@@ -375,22 +375,22 @@
       <LineId>1600001337</LineId>
     </Text>
 
-    <!-- Specialist AE-EgyptianShrine-R -->
+    <!-- Specialist AE-EgyptShrine-Cat-R -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder]</Text>
+      <Text>Sign of Anubis</Text>
       <LineId>1600001342</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Inspired by old egyptian gods.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Anubis is now watching these Shrines.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600001343</LineId>
     </Text>
 
-    <!-- Specialist AE-Sphinx-E -->
+    <!-- Specialist AE-AllShrines-Cat-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], Successor of the Sphinx</Text>
+      <Text>Micia Nedjem, Successor of the Sphinx</Text>
       <LineId>1600001346</LineId>
     </Text>
     <!-- Description -->

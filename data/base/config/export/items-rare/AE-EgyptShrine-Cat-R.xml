@@ -7,8 +7,8 @@
         <Values>
           <Standard>
             <GUID>1600001342</GUID>
-            <Name>Specialist AE-EgyptianShrine-R</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-EgyptianShrine-R.png</IconFilename>
+            <Name>Specialist AE-EgyptShrine-Cat-R</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-EgyptShrine-Cat-R.png</IconFilename>
             <InfoDescription>1600001343</InfoDescription>
           </Standard>
           <Effect>
@@ -21,13 +21,13 @@
             </Buffs>
             <Targets> <!-- Targets of Buff -->
               <Item>
+                <GUID>153591</GUID>
+              </Item>
+              <Item>
                 <GUID>153776</GUID>
               </Item>
               <Item>
                 <GUID>153777</GUID>
-              </Item>
-              <Item>
-                <GUID>153591</GUID>
               </Item>
             </Targets>
             <HideInGovernorsBar>1</HideInGovernorsBar>
@@ -59,8 +59,8 @@
         <Values>
           <Standard>
             <GUID>1600001343</GUID>
-            <Name>Specialist AE-EgyptianShrine-R BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-EgyptianShrine-R.png</IconFilename>
+            <Name>Specialist AE-EgyptShrine-Cat-R BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-EgyptShrine-Cat-R.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600001342</OasisId>
@@ -81,8 +81,8 @@
         <Values>
           <Standard>
             <GUID>1600001344</GUID>
-            <Name>Specialist AE-EgyptianShrine-R FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-EgyptianShrine-R.png</IconFilename>
+            <Name>Specialist AE-EgyptShrine-Cat-R FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-EgyptShrine-Cat-R.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>StreetDistance</EffectScope>
@@ -113,8 +113,8 @@
         <Values>
           <Standard>
             <GUID>1600001345</GUID>
-            <Name>Specialist AE-EgyptianShrine-R FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-EgyptianShrine-R.png</IconFilename>
+            <Name>Specialist AE-EgyptShrine-Cat-R FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-EgyptShrine-Cat-R.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600001342</OasisId>
@@ -138,4 +138,5 @@
   </Group>
 
 </ModOps>
+
 
