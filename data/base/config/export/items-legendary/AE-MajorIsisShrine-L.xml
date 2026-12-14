@@ -29,7 +29,7 @@
           <Item>
             <Niche>Religion</Niche>
             <TradePrice><ModValue Insert="$TradePrice_Legendary"/></TradePrice>
-            <BarkPool>83297</BarkPool>
+            <BarkPool>0</BarkPool>
             <Rarity>Legendary</Rarity>
             <Origin>DLC03</Origin>
           </Item>
