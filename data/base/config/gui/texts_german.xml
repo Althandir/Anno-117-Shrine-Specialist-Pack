@@ -218,7 +218,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Halte mindestens 5 Schreine von Ceres aktiv auf dieser Insel.</Text>
+      <Text>Wandert zwischen den Handwerkern der Ceres. (15x Produktionsgebäude der Ceres auf Insel)</Text>
       <LineId>1600000441</LineId>
     </Text>
 
@@ -235,7 +235,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Halte mindestens 5 Schreine von Cernunnos aktiv auf dieser Insel.</Text>
+      <Text>Wandert zwischen den Handwerkern des Cernunnos. (15x Produktionsgebäude des Cernunnos auf Insel)</Text>
       <LineId>1600000448</LineId>
     </Text>
 
@@ -252,7 +252,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Halte mindestens 5 Schreine von Epona aktiv auf dieser Insel.</Text>
+      <Text>Wandert zwischen den Handwerkern der Epona. (15x Produktionsgebäude der Epona auf Insel)</Text>
       <LineId>1600000455</LineId>
     </Text>
 
@@ -269,7 +269,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Halte mindestens 5 Schreine von Mars aktiv auf dieser Insel.</Text>
+      <Text>Wandert zwischen den Handwerkern des Mars. (15x Produktionsgebäude des Mars auf Insel)</Text>
       <LineId>1600000462</LineId>
     </Text>
 
@@ -286,7 +286,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Halte mindestens 5 Schreine von Merkur-Lugus aktiv auf dieser Insel.</Text>
+      <Text>Wandert zwischen den Handwerkern des Merkur-Lugus. (15x Produktionsgebäude des Merkur-Lugus auf Insel)</Text>
       <LineId>1600000469</LineId>
     </Text>
 
@@ -303,7 +303,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Halte mindestens 5 Schreine von Minerva aktiv auf dieser Insel.</Text>
+      <Text>Wandert zwischen den Handwerkern der Minerva. (15x Produktionsgebäude der Minerva auf Insel)</Text>
       <LineId>1600000476</LineId>
     </Text>
 
@@ -320,7 +320,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Halte mindestens 5 Schreine von Neptun aktiv auf dieser Insel.</Text>
+      <Text>Wandert zwischen den Handwerkern des Neptun. (15x Produktionsgebäude der Neptun auf Insel)</Text>
       <LineId>1600000483</LineId>
     </Text>
 
@@ -337,7 +337,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Bereitet ein Fest vor im Sinne der Isis. (750 Talentum of Isis Goods in Storage)</Text>
+      <Text>Wandert zwischen den Handwerkern der Isis. (15x Produktionsgebäude der Isis auf Insel)</Text>
       <LineId>1600001323</LineId>
     </Text>
 
@@ -354,7 +354,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Bereitet ein Fest vor im Sinne von Sobek. (750 Talentum of Sobek Goods in Storage)</Text>
+      <Text>Wandert zwischen den Handwerkern des Sobek. (15x Produktionsgebäude des Sobek auf Insel)</Text>
       <LineId>1600001330</LineId>
     </Text>
 
@@ -371,7 +371,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Bereitet ein Fest vor im Sinne von Thoth. (750 Talentum of Thoth Goods in Storage)</Text>
+      <Text>Wandert zwischen den Handwerkern des Thoth. (15x Produktionsgebäude des Thoth auf Insel)</Text>
       <LineId>1600001337</LineId>
     </Text>
 
@@ -395,8 +395,44 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Repsektiere ihre Authorität."&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>"Respektiere ihre Autorität."&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600001347</LineId>
+    </Text>
+
+    <!-- Specialist AE-Prod-IsisShrine-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder] AE-Prod-IsisShrine-E</Text>
+      <LineId>1600001356</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Segnet die Arbeiter der Isis &#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001357</LineId>
+    </Text>
+
+    <!-- Specialist AE-Prod-SobekShrine-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder] AE-Prod-SobekShrine-E</Text>
+      <LineId>1600001360</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Segnet die Arbeiter des Sobek &#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001361</LineId>
+    </Text>
+
+    <!-- Specialist AE-Prod-ThothShrine-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder] AE-Prod-ThothShrine-E</Text>
+      <LineId>1600001364</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Segnet die Arbeiter des Thoth &#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001365</LineId>
     </Text>
 
   </ModOp>
