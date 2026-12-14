@@ -34,6 +34,10 @@
 <Include File="items-epic/AE-Prod-MinervaShrine-E.xml" />
 <Include File="items-epic/AE-Prod-NeptuneShrine-E.xml" />
 
+<Include File="items-epic/AE-Prod-IsisShrine-E.xml" />
+<Include File="items-epic/AE-Prod-SobekShrine-E.xml" />
+<Include File="items-epic/AE-Prod-ThothShrine-E.xml" />
+
 <Include File="items-legendary/AE-MajorCeresShrine-L.xml" />
 <Include File="items-legendary/AE-MajorCernunnosShrine-L.xml" />
 <Include File="items-legendary/AE-MajorEponaShrine-L.xml" />
@@ -41,6 +45,10 @@
 <Include File="items-legendary/AE-MajorMercuryShrine-L.xml" />
 <Include File="items-legendary/AE-MajorMinervaShrine-L.xml" />
 <Include File="items-legendary/AE-MajorNeptuneShrine-L.xml" />
+
+<Include File="items-legendary/AE-MajorIsisShrine-L.xml" />
+<Include File="items-legendary/AE-MajorSobekShrine-L.xml" />
+<Include File="items-legendary/AE-MajorThothShrine-L.xml" />
 
 <!-- Add to Asset & Rewardpools -->
 

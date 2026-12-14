@@ -399,5 +399,41 @@
       <LineId>1600001347</LineId>
     </Text>
 
+    <!-- Specialist AE-Prod-IsisShrine-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder] AE-Prod-IsisShrine-E</Text>
+      <LineId>1600001356</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Anubis is now watching these Shrines.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001357</LineId>
+    </Text>
+
+    <!-- Specialist AE-Prod-SobekShrine-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder] AE-Prod-SobekShrine-E</Text>
+      <LineId>1600001360</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Respect her authority."&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001361</LineId>
+    </Text>
+
+    <!-- Specialist AE-Prod-ThothShrine-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder] AE-Prod-ThothShrine-E</Text>
+      <LineId>1600001364</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Respect her authority."&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001365</LineId>
+    </Text>
+
   </ModOp>
 </ModOps>
