@@ -121,7 +121,7 @@
       <LineId>1600000397</LineId>
     </Text>
 
-    <!-- Specialist AE-GoodsCeresShrine-E -->
+    <!-- Specialist AE-Prod-CeresShrine-E -->
     <!-- Title -->
     <Text>
       <Text>Traveling Worker of Ceres</Text>
@@ -133,7 +133,7 @@
       <LineId>1600000358</LineId>
     </Text>
 
-    <!-- Specialist AE-GoodsCernunnosShrine-E -->
+    <!-- Specialist AE-Prod-CernunnosShrine-E -->
     <!-- Title -->
     <Text>
       <Text>Traveling Worker of Cernunnos</Text>
@@ -145,7 +145,7 @@
       <LineId>1600000362</LineId>
     </Text>
 
-    <!-- Specialist AE-GoodsEponaShrine-E -->
+    <!-- Specialist AE-Prod-EponaShrine-E -->
     <!-- Title -->
     <Text>
       <Text>Traveling Worker of Epona</Text>
@@ -157,7 +157,7 @@
       <LineId>1600000366</LineId>
     </Text>
 
-    <!-- Specialist AE-GoodsMarsShrine-E -->
+    <!-- Specialist AE-Combi-MarsShrine-E -->
     <!-- Title -->
     <Text>
       <Text>Traveling Worker of Mars</Text>
@@ -165,11 +165,11 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Chosen by Mars to assist at his hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity within street distance of the shrine.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Chosen by Mars to assist at his hard work.&#xD;Hint: Effect applies to all blessed chains associated with this deity AND recruitment buildings within street distance of the shrine.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000370</LineId>
     </Text>
 
-    <!-- Specialist AE-GoodsMercuryShrine-E -->
+    <!-- Specialist AE-Prod-MercuryShrine-E -->
     <!-- Title -->
     <Text>
       <Text>Traveling Worker of Mercury-Lugus</Text>
@@ -181,7 +181,7 @@
       <LineId>1600000374</LineId>
     </Text>
 
-    <!-- Specialist AE-GoodsMinervaShrine-E -->
+    <!-- Specialist AE-Prod-MinervaShrine-E -->
     <!-- Title -->
     <Text>
       <Text>Traveling Worker of Minerva</Text>
@@ -193,7 +193,7 @@
       <LineId>1600000378</LineId>
     </Text>
 
-    <!-- Specialist AE-GoodsNeptuneShrine-E -->
+    <!-- Specialist AE-Prod-NeptuneShrine-E -->
     <!-- Title -->
     <Text>
       <Text>Traveling Worker of Neptune</Text>

@@ -1,27 +1,27 @@
 <ModOps>
-  <!-- Item Definition GUID:1600000361 - 1600000364 | LineID:1600000361 - 1600000362  -->
+  <!-- Item Definition GUID:1600000381 - 1600000384 | LineID:1600000381 - 1600000382  -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
         <Template>Item</Template>
         <Values>
           <Standard>
-            <GUID>1600000361</GUID>
-            <Name>Specialist AE-GoodsCernunnosShrine-E</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/Shrine_Goods_C_Cernunnos.png</IconFilename>
-            <InfoDescription>1600000362</InfoDescription>
+            <GUID>1600000381</GUID>
+            <Name>Specialist AE-Prod-NeptuneShrine-E</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Prod-NeptuneShrine-E.png</IconFilename>
+            <InfoDescription>1600000382</InfoDescription>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
             <SourceCategory>Item</SourceCategory>
             <Buffs>
               <Item>
-                <GUID>1600000362</GUID>
+                <GUID>1600000382</GUID>
               </Item>
             </Buffs>
             <Targets> <!-- Targets of Buff -->
               <Item>
-                <GUID>82498</GUID>
+                <GUID>82493</GUID>
               </Item>
             </Targets>
             <HideInGovernorsBar>1</HideInGovernorsBar>
@@ -36,7 +36,7 @@
             <DefaultLockedState>0</DefaultLockedState>
           </Locked>
           <Text>
-            <OasisId>1600000361</OasisId>
+            <OasisId>1600000381</OasisId>
           </Text>
         </Values>
       </Asset>
@@ -51,15 +51,15 @@
         <Template>BuildingBuff</Template>
         <Values>
           <Standard>
-            <GUID>1600000362</GUID>
-            <Name>Specialist AE-GoodsCernunnosShrine-E BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/Shrine_Goods_C_Cernunnos.png</IconFilename>
+            <GUID>1600000382</GUID>
+            <Name>Specialist AE-Prod-NeptuneShrine-E BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Prod-NeptuneShrine-E.png</IconFilename>
           </Standard>
           <Text>
-            <OasisId>1600000361</OasisId>
+            <OasisId>1600000381</OasisId>
           </Text>
           <BuildingUpgrade>
-            <AdditionalFunctionalEffect>1600000363</AdditionalFunctionalEffect>
+            <AdditionalFunctionalEffect>1600000383</AdditionalFunctionalEffect>
           </BuildingUpgrade>
           <Buff>
             <SourceCategory>Item</SourceCategory>
@@ -83,21 +83,21 @@
         <Template>Effect</Template>
         <Values>
           <Standard>
-            <GUID>1600000363</GUID>
-            <Name>Specialist AE-GoodsCernunnosShrine-E FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/Shrine_Goods_C_Cernunnos.png</IconFilename>
+            <GUID>1600000383</GUID>
+            <Name>Specialist AE-Prod-NeptuneShrine-E FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Prod-NeptuneShrine-E.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>StreetDistance</EffectScope>
             <SourceCategory>Adjacency</SourceCategory>
             <Buffs>
               <Item>
-                <GUID>1600000364</GUID>
+                <GUID>1600000384</GUID>
               </Item>
             </Buffs>
             <Targets>
               <Item>
-                <GUID>50243</GUID>
+                <GUID>30947</GUID>
               </Item>
             </Targets>
             <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
@@ -105,7 +105,7 @@
             <EffectIconCategory>DoublePositive</EffectIconCategory>
           </Effect>
           <Text>
-            <OasisId>1600000361</OasisId>
+            <OasisId>1600000381</OasisId>
           </Text>
         </Values>
       </Asset>
@@ -116,12 +116,12 @@
         <Template>BuildingBuff</Template>
         <Values>
           <Standard>
-            <GUID>1600000364</GUID>
-            <Name>Specialist AE-GoodsCernunnosShrine-E FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/Shrine_Goods_C_Cernunnos.png</IconFilename>
+            <GUID>1600000384</GUID>
+            <Name>Specialist AE-Prod-NeptuneShrine-E FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Prod-NeptuneShrine-E.png</IconFilename>
           </Standard>
           <Text>
-            <OasisId>1600000361</OasisId>
+            <OasisId>1600000381</OasisId>
           </Text>
           <Buff>
             <SourceCategory>Adjacency</SourceCategory>

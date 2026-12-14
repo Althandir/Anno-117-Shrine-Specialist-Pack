@@ -7,8 +7,8 @@
         <Values>
           <Standard>
             <GUID>1600000369</GUID>
-            <Name>Specialist AE-GoodsMarsShrine-E</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/Shrine_Goods_R_Mars.png</IconFilename>
+            <Name>Specialist AE-Combi-MarsShrine-E</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Combi-MarsShrine-E.png</IconFilename>
             <InfoDescription>1600000370</InfoDescription>
           </Standard>
           <Effect>
@@ -52,8 +52,8 @@
         <Values>
           <Standard>
             <GUID>1600000370</GUID>
-            <Name>Specialist AE-GoodsMarsShrine-E BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/Shrine_Goods_R_Mars.png</IconFilename>
+            <Name>Specialist AE-Combi-MarsShrine-E BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Combi-MarsShrine-E.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000369</OasisId>
@@ -84,8 +84,8 @@
         <Values>
           <Standard>
             <GUID>1600000371</GUID>
-            <Name>Specialist AE-GoodsMarsShrine-E FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/Shrine_Goods_R_Mars.png</IconFilename>
+            <Name>Specialist AE-Combi-MarsShrine-E FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Combi-MarsShrine-E.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>StreetDistance</EffectScope>
@@ -98,6 +98,9 @@
             <Targets>
               <Item>
                 <GUID>80564</GUID>
+              </Item>
+              <Item>
+                <GUID>53358</GUID>
               </Item>
             </Targets>
             <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
@@ -117,8 +120,8 @@
         <Values>
           <Standard>
             <GUID>1600000372</GUID>
-            <Name>Specialist AE-GoodsMarsShrine-E FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Shrine-Pack/Shrine_Goods_R_Mars.png</IconFilename>
+            <Name>Specialist AE-Combi-MarsShrine-E FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Shrine-Pack/AE-Combi-MarsShrine-E.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000369</OasisId>
@@ -126,6 +129,9 @@
           <Buff>
             <SourceCategory>Adjacency</SourceCategory>
           </Buff>
+          <RecruitmentUpgrade>
+            <RecruitmentSpeedInPercent>50</RecruitmentSpeedInPercent>
+          </RecruitmentUpgrade>
           <FactoryUpgrade>
             <ProductivityUpgrade>
               <Value><ModValue Insert="$ShrineDeity_Epic_Productivity_Amount"/></Value>
