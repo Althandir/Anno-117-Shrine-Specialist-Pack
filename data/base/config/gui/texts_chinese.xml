@@ -4,84 +4,84 @@
     <!-- Specialist AE-RomanShrines-R -->
     <!-- Title -->
     <Text>
-      <Text>Follower of Ceres</Text>
-      <LineId>1600000329</LineId> <!-- &lt;GUID&gt;1600000329&lt;/GUID&gt; -->
+      <Text>Follower of the Roman Gods</Text>
+      <LineId>1600000329</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Prays at the shrine to find the blessing of Ceres.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Prays for the blessing of the roman deities.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000330</LineId>
     </Text>
 
     <!-- Specialist AE-AlbionShrines-R -->
     <!-- Title -->
     <Text>
-      <Text>Follower of Cernunnos</Text>
-      <LineId>1600000333</LineId> <!-- &lt;GUID&gt;1600000333&lt;/GUID&gt; -->
+      <Text>Follower of the Albionic Gods</Text>
+      <LineId>1600000333</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Prays at the shrine to find the blessing of Cernunnos.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Prays for the blessing of the albionic deities.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000334</LineId>
-    </Text>
-
-    <!-- Specialist AE-CeresIsisShrine-Fest-R -->
-    <!-- Title -->
-    <Text>
-      <Text>Follower of Epona</Text>
-      <LineId>1600000337</LineId> <!-- &lt;GUID&gt;1600000337&lt;/GUID&gt; -->
-    </Text>
-    <!-- Description -->
-    <Text>
-      <Text>Prays at the shrine to find the blessing of Epona.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
-      <LineId>1600000338</LineId>
-    </Text>
-
-    <!-- Specialist AE-MarsSobekShrine-Raid-R -->
-    <!-- Title -->
-    <Text>
-      <Text>Follower of Mars</Text>
-      <LineId>1600000341</LineId> <!-- &lt;GUID&gt;1600000341&lt;/GUID&gt; -->
-    </Text>
-    <!-- Description -->
-    <Text>
-      <Text>Prays at the shrine to find the blessing of Mars.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
-      <LineId>1600000342</LineId>
     </Text>
 
     <!-- Specialist AE-MercurLugus-Sync-R -->
     <!-- Title -->
     <Text>
       <Text>Follower of Mercury-Lugus</Text>
-      <LineId>1600000345</LineId> <!-- &lt;GUID&gt;1600000345&lt;/GUID&gt; -->
+      <LineId>1600000345</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Prays at the shrine to find the blessing of Mercury-Lugus.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Prays at the shrine to find the blessing of Mercury or Lugus. Whom ever grant's him denari.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000346</LineId>
+    </Text>
+
+    <!-- Specialist AE-CeresIsisShrine-Fest-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Follower of Fertility</Text>
+      <LineId>1600000337</LineId> 
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Seeks the blessing of Fertility.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000338</LineId>
+    </Text>
+
+    <!-- Specialist AE-MarsSobekShrine-Raid-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Follower of Abundance</Text>
+      <LineId>1600000341</LineId> 
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"How to get more then we need? By taking others abundance by honor!".&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600000342</LineId>
     </Text>
 
     <!-- Specialist AE-MinervaThothShrine-R -->
     <!-- Title -->
     <Text>
-      <Text>Follower of Minerva</Text>
-      <LineId>1600000349</LineId> <!-- &lt;GUID&gt;1600000349&lt;/GUID&gt; -->
+      <Text>Follower of Wisdom</Text>
+      <LineId>1600000349</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Prays at the shrine to find the blessing of Minerva.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Prays for eternal wisdom.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000350</LineId>
     </Text>
 
     <!-- Specialist AE-NepEpoShrine-Surfer-R -->
     <!-- Title -->
     <Text>
-      <Text>Follower of Neptune</Text>
-      <LineId>1600000353</LineId> <!-- &lt;GUID&gt;1600000353&lt;/GUID&gt; -->
+      <Text>Follower of Dreams</Text>
+      <LineId>1600000353</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Prays at the shrine to find the blessing of Neptune.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Gained the ability to ride the horses. Now he wants to ride the waves! &#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000354</LineId>
     </Text>
 
@@ -89,7 +89,7 @@
     <!-- Title -->
     <Text>
       <Text>Blessed Vigiles</Text>
-      <LineId>1600000388</LineId> <!-- &lt;GUID&gt;1600000388&lt;/GUID&gt; -->
+      <LineId>1600000388</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -101,7 +101,7 @@
     <!-- Title -->
     <Text>
       <Text>Blessed Custodes</Text>
-      <LineId>1600000392</LineId> <!-- &lt;GUID&gt;1600000392&lt;/GUID&gt; -->
+      <LineId>1600000392</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -113,7 +113,7 @@
     <!-- Title -->
     <Text>
       <Text>Smelling Shrine Visitor</Text>
-      <LineId>1600000396</LineId> <!-- &lt;GUID&gt;1600000396&lt;/GUID&gt; -->
+      <LineId>1600000396</LineId> 
     </Text>
     <!-- Description -->
     <Text>
@@ -125,7 +125,7 @@
     <!-- Title -->
     <Text>
       <Text>Traveling Worker of Ceres</Text>
-      <LineId>1600000357</LineId> <!-- &lt;GUID&gt;1600000353&lt;/GUID&gt; -->
+      <LineId>1600000357</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -137,7 +137,7 @@
     <!-- Title -->
     <Text>
       <Text>Traveling Worker of Cernunnos</Text>
-      <LineId>1600000361</LineId> <!-- &lt;GUID&gt;1600000361&lt;/GUID&gt; -->
+      <LineId>1600000361</LineId> 
     </Text>
     <!-- Description -->
     <Text>
@@ -149,7 +149,7 @@
     <!-- Title -->
     <Text>
       <Text>Traveling Worker of Epona</Text>
-      <LineId>1600000365</LineId> <!-- &lt;GUID&gt;1600000365&lt;/GUID&gt; -->
+      <LineId>1600000365</LineId> 
     </Text>
     <!-- Description -->
     <Text>
@@ -161,11 +161,11 @@
     <!-- Title -->
     <Text>
       <Text>Traveling Worker of Mars</Text>
-      <LineId>1600000369</LineId> <!-- &lt;GUID&gt;1600000369&lt;/GUID&gt; -->
+      <LineId>1600000369</LineId> 
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Chosen by Mars to assist at his hard work.&#xD;&#xD;(Effect applies to all blessed chains associated with this deity within street distance of the shrine)&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Chosen by Mars to assist at his hard work.&#xD;&#xD;(Effect applies to all blessed chains associated with this deity AND recruitment buildings within street distance of the shrine)&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000370</LineId>
     </Text>
 
@@ -173,7 +173,7 @@
     <!-- Title -->
     <Text>
       <Text>Traveling Worker of Mercury-Lugus</Text>
-      <LineId>1600000373</LineId> <!-- &lt;GUID&gt;1600000373&lt;/GUID&gt; -->
+      <LineId>1600000373</LineId> 
     </Text>
     <!-- Description -->
     <Text>
@@ -185,7 +185,7 @@
     <!-- Title -->
     <Text>
       <Text>Traveling Worker of Minerva</Text>
-      <LineId>1600000377</LineId> <!-- &lt;GUID&gt;1600000377&lt;/GUID&gt; -->
+      <LineId>1600000377</LineId> 
     </Text>
     <!-- Description -->
     <Text>
@@ -197,7 +197,7 @@
     <!-- Title -->
     <Text>
       <Text>Traveling Worker of Neptune</Text>
-      <LineId>1600000381</LineId> <!-- &lt;GUID&gt;1600000381&lt;/GUID&gt; -->
+      <LineId>1600000381</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -209,7 +209,7 @@
     <!-- Title -->
     <Text>
       <Text>Blessed Follower of Ceres</Text>
-      <LineId>1600000439</LineId> <!-- &lt;GUID&gt;1600000439&lt;/GUID&gt; -->
+      <LineId>1600000439</LineId> 
     </Text>
     <!-- Description -->
     <Text>
@@ -218,7 +218,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Have at least 5 Shrines of Ceres active on this Island.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Wanders between the Craftsman of Ceres. (15x Production related to Ceres on Island)</Text>
       <LineId>1600000441</LineId>
     </Text>
 
@@ -226,7 +226,7 @@
     <!-- Title -->
     <Text>
       <Text>Blessed Journeying Druid of Cernunnos</Text>
-      <LineId>1600000446</LineId> <!-- &lt;GUID&gt;1600000446&lt;/GUID&gt; -->
+      <LineId>1600000446</LineId> 
     </Text>
     <!-- Description -->
     <Text>
@@ -235,7 +235,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Have at least 5 Shrines of Cernunnos active on this Island.</Text>
+      <Text>Wanders between the Craftsman of Cernunnos. (15x Production related to Cernunnos on Island)</Text>
       <LineId>1600000448</LineId>
     </Text>
 
@@ -243,7 +243,7 @@
     <!-- Title -->
     <Text>
       <Text>Blessed Journeying Druid of Epona</Text>
-      <LineId>1600000453</LineId> <!-- &lt;GUID&gt;1600000453&lt;/GUID&gt; -->
+      <LineId>1600000453</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -252,7 +252,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Have at least 5 Shrines of Epona active on this Island.</Text>
+      <Text>Wanders between the Craftsman of Epona. (15x Production related to Epona on Island)</Text>
       <LineId>1600000455</LineId>
     </Text>
 
@@ -260,7 +260,7 @@
     <!-- Title -->
     <Text>
       <Text>Blessed Follower of Mars</Text>
-      <LineId>1600000460</LineId> <!-- &lt;GUID&gt;1600000460&lt;/GUID&gt; -->
+      <LineId>1600000460</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -269,7 +269,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Have at least 5 Shrines of Mars active on this Island.</Text>
+      <Text>Wanders between the Craftsman of Mars. (15x Production related to Mars on Island)</Text>
       <LineId>1600000462</LineId>
     </Text>
 
@@ -277,7 +277,7 @@
     <!-- Title -->
     <Text>
       <Text>Blessed Follower of Mercury-Lugus</Text>
-      <LineId>1600000467</LineId> <!-- &lt;GUID&gt;1600000467&lt;/GUID&gt; -->
+      <LineId>1600000467</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -286,7 +286,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Have at least 5 Shrines of Mercury-Lugus active on this Island.</Text>
+      <Text>Wanders between the Craftsman of Mercury-Lugus. (15x Production related to Mercury-Lugus on Island | These are Gold and Silver Chain)</Text>
       <LineId>1600000469</LineId>
     </Text>
 
@@ -294,7 +294,7 @@
     <!-- Title -->
     <Text>
       <Text>Blessed Follower of Minerva</Text>
-      <LineId>1600000474</LineId> <!-- &lt;GUID&gt;1600000474&lt;/GUID&gt; -->
+      <LineId>1600000474</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -303,7 +303,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Have at least 5 Shrines of Minerva active on this Island.</Text>
+      <Text>Wanders between the Craftsman of Minerva. (15x Production related to Minerva on Island)</Text>
       <LineId>1600000476</LineId>
     </Text>
 
@@ -311,7 +311,7 @@
     <!-- Title -->
     <Text>
       <Text>Blessed Follower of Neptune</Text>
-      <LineId>1600000481</LineId> <!-- &lt;GUID&gt;1600000481&lt;/GUID&gt; -->
+      <LineId>1600000481</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -320,8 +320,119 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Have at least 5 Shrines of Neptune active on this Island.</Text>
+      <Text>Wanders between the Craftsman of Neptune. (15x Production related to Neptune on Island)</Text>
       <LineId>1600000483</LineId>
+    </Text>
+    
+    <!-- Specialist AE-MajorIsisShrine-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Shrine Guardian of Isis</Text>
+      <LineId>1600001321</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Protector of the ancient faith of Isis.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001322</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>Wanders between the Craftsman of Isis. (15x Production related to Isis on Island)</Text>
+      <LineId>1600001323</LineId>
+    </Text>
+
+    <!-- Specialist AE-MajorSobekShrine-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Shrine Guardian of Sobek</Text>
+      <LineId>1600001328</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Protector of the ancient faith of Sobek.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001329</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>Wanders between the Craftsman of Sobek. (15x Production related to Sobek on Island)</Text>
+      <LineId>1600001330</LineId>
+    </Text>
+
+    <!-- Specialist AE-MajorThothShrine-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Shrine Guardian of Thoth</Text>
+      <LineId>1600001335</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Protector of the ancient faith of Thoth.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001336</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>Wanders between the Craftsman of Thoth. (15x Production related to Thoth on Island)</Text>
+      <LineId>1600001337</LineId>
+    </Text>
+
+    <!-- Specialist AE-EgyptShrine-Cat-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Sign of Anubis</Text>
+      <LineId>1600001342</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Anubis is now watching these Shrines.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001343</LineId>
+    </Text>
+
+    <!-- Specialist AE-AllShrines-Cat-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Micia Nedjem, Successor of the Sphinx</Text>
+      <LineId>1600001346</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Respect her authority."&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001347</LineId>
+    </Text>
+
+    <!-- Specialist AE-Prod-IsisShrine-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Traveling Isis-Priestess</Text>
+      <LineId>1600001356</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Blesses Isis' workers &#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001357</LineId>
+    </Text>
+
+    <!-- Specialist AE-Prod-SobekShrine-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Traveling Sobek-Priestess</Text>
+      <LineId>1600001360</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Blesses Sobek's workers &#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001361</LineId>
+    </Text>
+
+    <!-- Specialist AE-Prod-ThothShrine-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Traveling Thoth-Priestess</Text>
+      <LineId>1600001364</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Blesses Thoth's workers &#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <LineId>1600001365</LineId>
     </Text>
 
   </ModOp>
