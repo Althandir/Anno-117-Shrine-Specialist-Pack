@@ -402,7 +402,7 @@
     <!-- Specialist AE-Prod-IsisShrine-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder] AE-Prod-IsisShrine-E</Text>
+      <Text>Reisende Isis-Priesterin</Text>
       <LineId>1600001356</LineId>
     </Text>
     <!-- Description -->
@@ -414,7 +414,7 @@
     <!-- Specialist AE-Prod-SobekShrine-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder] AE-Prod-SobekShrine-E</Text>
+      <Text>Reisende Sobek-Priesterin</Text>
       <LineId>1600001360</LineId>
     </Text>
     <!-- Description -->
@@ -426,7 +426,7 @@
     <!-- Specialist AE-Prod-ThothShrine-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder] AE-Prod-ThothShrine-E</Text>
+      <Text>Reisende Thoth-Priesterin</Text>
       <LineId>1600001364</LineId>
     </Text>
     <!-- Description -->
