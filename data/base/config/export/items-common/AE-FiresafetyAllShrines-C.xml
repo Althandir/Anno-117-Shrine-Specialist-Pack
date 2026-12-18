@@ -30,7 +30,7 @@
             <Niche>Religion</Niche>
             <TradePrice><ModValue Insert="$TradePrice_Common"/></TradePrice>
             <BarkPool>83300</BarkPool> <!-- <GUID>83300</GUID> -->
-            <Rarity>Rare</Rarity>
+            <Rarity>Common</Rarity>
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
