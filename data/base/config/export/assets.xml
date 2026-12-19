@@ -19,6 +19,8 @@
 <Include File="items-rare/AE-MinervaThothShrine-R.xml" />
 <Include File="items-rare/AE-NepEpoShrine-Surfer-R.xml" />
 
+<Include File="items-epic/AE-AllShrines-Cat-E.xml" />
+
 <Include File="items-epic/AE-Prod-CeresShrine-E.xml" />
 <Include File="items-epic/AE-Prod-CernunnosShrine-E.xml" />
 <Include File="items-epic/AE-Prod-EponaShrine-E.xml" />
