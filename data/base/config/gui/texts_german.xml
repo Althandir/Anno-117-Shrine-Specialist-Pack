@@ -177,7 +177,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Auserwählt von Merkur-Lugus um ihm bei seiner Arbeit zu helfen.&#xD;&#xD;(Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten in Reichweite des Schreins)&#xD;Für Merkur-Lugus sind dies Gold und Silber.&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Auserwählt von Merkur-Lugus um ihm bei seiner Arbeit zu helfen.&#xD;&#xD;(Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten in Reichweite des Schreins)&#xD;(Für Merkur-Lugus sind dies Gold und Silber).&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000374</LineId>
     </Text>
 
@@ -407,7 +407,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Segnet die Arbeiter der Isis &#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Segnet die Arbeiter der Isis. &#xD;&#xD;(Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten in Reichweite des Schreins)&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600001357</LineId>
     </Text>
 
@@ -419,7 +419,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Segnet die Arbeiter des Sobek &#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Segnet die Arbeiter des Sobek. &#xD;&#xD;(Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten in Reichweite des Schreins)&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600001361</LineId>
     </Text>
 
@@ -431,7 +431,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Segnet die Arbeiter des Thoth &#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Segnet die Arbeiter des Thoth. &#xD;&#xD;(Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten in Reichweite des Schreins)&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600001365</LineId>
     </Text>
 
