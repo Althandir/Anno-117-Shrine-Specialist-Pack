@@ -1,6 +1,6 @@
 {
   "ModID": "althandir-altdolphin-specialists-shrine-pack",
-  "Version": "3.0.2",
+  "Version": "3.0.3",
   "Anno": 8,
   "IncompatibleIds": null,
   "ModDependencies": null,
@@ -109,7 +109,7 @@
     "ShrineDeity_Epic_Productivity_Amount":
     {
       "label": "Productivity from Epic Shrine Specialists",
-      "default": "25"
+      "default": "20"
     },
     "ShrineDeity_Epic_MaintenanceBuff":
     {
@@ -119,7 +119,7 @@
     "ShrineDeity_Epic_WFMaintenanceBuff":
     {
       "label": "Workforce-Buff from Epic Shrine Specialists",
-      "default": "-25"
+      "default": "-33"
     }
   }
 
