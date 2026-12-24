@@ -114,7 +114,7 @@
     "ShrineDeity_Epic_MaintenanceBuff":
     {
       "label": "Maintenance-Buff from Epic Shrine Specialists",
-      "default": "-33"
+      "default": "50"
     },
     "ShrineDeity_Epic_WFMaintenanceBuff":
     {
