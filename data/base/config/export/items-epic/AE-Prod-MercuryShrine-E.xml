@@ -97,7 +97,7 @@
             </Buffs>
             <Targets>
               <Item>
-                <GUID>50312</GUID> <!--TODO: Subject to Change! As game does not uses this AssetPool anywhere -->
+                <GUID>1600001452</GUID> 
               </Item>
             </Targets>
             <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
