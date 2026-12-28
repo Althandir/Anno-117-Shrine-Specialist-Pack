@@ -165,7 +165,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Auserwählt von Mars um ihm bei seiner Arbeit zu helfen.&#xD;&#xD;(Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten UND Ausbildungsgebäude in Reichweite des Schreins)&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Auserwählt von Mars um ihm bei seiner Arbeit zu helfen.&#xD;&#xD;(Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten UND Ausbildungsgebäude in Reichweite des Schreins.)&#xD;(Gewährt auch +50% Rekrutierungsgeschwindigkeit.)&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000370</LineId>
     </Text>
 
@@ -177,7 +177,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Auserwählt von Merkur-Lugus um ihm bei seiner Arbeit zu helfen.&#xD;&#xD;(Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten in Reichweite des Schreins)&#xD;(Für Merkur-Lugus sind dies Gold und Silber).&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
+      <Text>Auserwählt von Merkur-Lugus um ihm bei seiner Arbeit zu helfen.&#xD;&#xD;(Effekt wirkt auf alle von dieser Gottheit gesegneten Ketten in Reichweite des Schreins)&#xD;(Für Merkur-Lugus sind dies die Ketten: Gold und Silber).&#xD;&#xD;(Altdolphin-Shrine-Pack)</Text>
       <LineId>1600000374</LineId>
     </Text>
 
