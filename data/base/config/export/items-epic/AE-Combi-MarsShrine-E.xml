@@ -130,7 +130,7 @@
             <SourceCategory>Adjacency</SourceCategory>
           </Buff>
           <RecruitmentUpgrade>
-            <RecruitmentSpeedInPercent>33</RecruitmentSpeedInPercent>
+            <RecruitmentSpeedInPercent>50</RecruitmentSpeedInPercent>
           </RecruitmentUpgrade>
           <FactoryUpgrade>
             <ProductivityUpgrade>
