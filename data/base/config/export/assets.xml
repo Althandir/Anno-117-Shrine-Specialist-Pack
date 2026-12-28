@@ -5,6 +5,9 @@
 # or my stupid brain getting new Ideas all the time and never finishing something >~<
 -->
 <ModOps>
+<!-- Load Custom Assetpools-->
+<Include File="pools/custom/mercurygoods-altdolphin.xml" />
+
 <!-- Load Each Specialists from corresponding file -->
 
 <Include File="items-common/AE-FiresafetyAllShrines-C.xml" />
@@ -18,6 +21,7 @@
 <Include File="items-rare/AE-MercurLugus-Sync-R.xml" />
 <Include File="items-rare/AE-MinervaThothShrine-R.xml" />
 <Include File="items-rare/AE-NepEpoShrine-Surfer-R.xml" />
+<Include File="items-rare/AE-EgyptShrine-Cat-R.xml" />
 
 <Include File="items-epic/AE-AllShrines-Cat-E.xml" />
 

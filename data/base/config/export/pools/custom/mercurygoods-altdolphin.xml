@@ -1,0 +1,48 @@
+<ModOps>
+  <ModOp Type="addNextSibling" GUID="43602">
+    <Template>AssetPool</Template>
+    <Values>
+      <Standard>
+        <GUID>1600001452</GUID>
+        <Name>Mercury Goods - Altdolphin</Name>
+        <IconFilename>data/ui/fhd/base/icon_content/religion/icon_2d_deity_mercury.png</IconFilename>
+      </Standard>
+      <AssetPool>
+        <AssetList>
+          <!-- Albion -->  
+          <Item>
+            <Asset>5980</Asset>
+          </Item>
+          <Item>
+            <Asset>5472</Asset>
+          </Item>
+          <!-- Latium -->  
+          <Item>
+            <Asset>31753</Asset>
+          </Item>
+          <Item>
+            <Asset>31755</Asset>
+          </Item>
+          <Item>
+            <Asset>50280</Asset>
+          </Item>
+          <!-- Egypt -->
+          <Item>
+            <Asset>152204</Asset>
+          </Item>
+          <Item>
+            <Asset>152358</Asset>
+          </Item>
+          <Item>
+            <Asset>152249</Asset>
+          </Item>
+          <!-- Future -->
+        </AssetList>
+      </AssetPool>
+      <Text>
+        <OasisId>-6909128243509688555</OasisId> <!-- Pasted from Old Mercury Goods - Can be depricated anytime by official Update -->
+      </Text>
+    </Values>
+  </ModOp>
+</ModOps>
+
