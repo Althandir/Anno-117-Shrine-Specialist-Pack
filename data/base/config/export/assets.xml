@@ -21,6 +21,7 @@
 <Include File="items-rare/AE-MercurLugus-Sync-R.xml" />
 <Include File="items-rare/AE-MinervaThothShrine-R.xml" />
 <Include File="items-rare/AE-NepEpoShrine-Surfer-R.xml" />
+<Include File="items-rare/AE-EgyptShrine-Cat-R.xml" />
 
 <Include File="items-epic/AE-AllShrines-Cat-E.xml" />
 
